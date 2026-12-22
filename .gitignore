@@ -18,8 +18,9 @@ data/progress.db
 data/cache.db
 *.db-journal
 
-# Falling Fruit download and the spots table built from it (kept local; CC BY-NC-SA)
-data/fallingfruit/
+# The raw Falling Fruit download stays local; the spots table built from it is shared
+# (with its license note) so the online version has it too.
+data/fallingfruit/raw/
 
 # OS / editor
 .DS_Store

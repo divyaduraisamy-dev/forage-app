@@ -12,7 +12,9 @@
         "--server.port",
         "8565",
         "--server.headless",
-        "true"
+        "true",
+        "--server.address",
+        "localhost"
       ],
       "port": 8565
     }

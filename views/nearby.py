@@ -8,14 +8,19 @@ import requests
 import streamlit as st
 
 from forage import fallingfruit, geocode, inat, ui
-from forage.progress import Progress
+from forage.mode import is_online
 from forage.species import DANGERS, DANGEROUS, MONTH_NAMES, catalog, taxa
 
 today = dt.date.today()
 month_name = MONTH_NAMES[today.month - 1]
 cat = catalog()
 records = taxa()
-learned = Progress().learned_ids()
+if is_online():
+    learned = set()
+else:
+    from forage.progress import Progress
+
+    learned = Progress().learned_ids()
 RADII = [2, 5, 10, 25, 50]
 SPOT_LIMIT = 400
 ZOOM = {2: 13, 5: 12, 10: 11, 25: 9.5, 50: 8.5}
@@ -57,6 +62,9 @@ if go:
         st.session_state["places"] = [
             {"name": f"{coords[0]:.4f}, {coords[1]:.4f}", "lat": coords[0], "lng": coords[1], "source": "coordinates"}
         ]
+    elif not geocode.enabled():
+        st.info("Place-name search is turned off right now. Paste coordinates instead, like "
+                "42.65, -73.75.")
     elif geocode.looks_like_street_address(query):
         st.warning(
             "That looks like a street address. To keep personal details private (and follow "

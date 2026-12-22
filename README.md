@@ -1,8 +1,15 @@
 # Forage
 
-A private app, just for you, for learning to identify wild plants and mushrooms of
-northeastern North America, along with their dangerous lookalikes. It teaches a few new species
-a day, quizzes you with spaced review, and shows which species have been recorded near a place.
+An app for learning to identify wild plants and mushrooms of northeastern North America,
+along with their dangerous lookalikes. It teaches a few new species a day, quizzes you with
+spaced review, and shows which species have been recorded near a place.
+
+It runs two ways from the same code:
+
+- **On your computer:** everything, including daily lessons and saved progress.
+- **Online (Streamlit Community Cloud):** the library, the nearby search and practice quizzes.
+  It saves nothing, because Community Cloud wipes an app's files whenever it sleeps or
+  restarts. The app switches by itself: opened at `localhost` it's the full version.
 
 **Learning tool only.** Never eat anything because of this app. Confirm every find in person
 with a local expert. When in doubt, throw it out. Poison Help (US): 1-800-222-1222, or 911 in an
@@ -14,11 +21,11 @@ In Terminal:
 
 ```bash
 cd ~/Downloads/forage-app
-uv run streamlit run app.py --server.port 8565 --server.headless true
+uv run streamlit run app.py --server.port 8565 --server.headless true --server.address localhost
 ```
 
-Then open http://localhost:8565 in your browser. Only your computer can open it (the app
-listens on localhost only). To stop it, press Ctrl+C in Terminal.
+Then open http://localhost:8565 in your browser. `--server.address localhost` keeps it to your
+computer, so other devices on your network can't open it. To stop it, press Ctrl+C in Terminal.
 
 uv installs Python and everything the app needs the first time you run it.
 
@@ -28,6 +35,7 @@ uv installs Python and everything the app needs the first time you run it.
   sidebar), then a short quiz on today's new ones. Once you're done, you can practice or learn
   one more.
 - **Library:** every edible species and every dangerous lookalike, one card at a time.
+- **Practice:** quiz yourself on any species, without saving anything.
 - **Near a place:** type a town, park or trail (or coordinates). See which species on your list
   have research-grade iNaturalist sightings nearby, whether they've been seen this month, which
   dangerous lookalikes are recorded there too, and Falling Fruit's mapped spots.
@@ -42,12 +50,14 @@ next review waits longer: 1, 3, 7, 14, 30, then 60 days. A wrong answer, any day
 tomorrow. Practice answers don't change the schedule, except that a miss brings a species back
 tomorrow.
 
-## Your data (all on this computer, none of it in git)
+## Your data
 
-- `data/progress.db`: your progress. Delete it to start over.
-- `data/cache.db`: saved answers from iNaturalist and OpenStreetMap, so the app doesn't ask twice.
-  Safe to delete.
-- `data/fallingfruit/`: the Falling Fruit download and the spots table built from it.
+- `data/progress.db`: your progress, on your computer only (not in git). Delete it to start over.
+- `data/cache.db`: saved answers from iNaturalist and OpenStreetMap, so the app doesn't ask twice
+  (not in git). Safe to delete.
+- `data/fallingfruit/raw/`: the Falling Fruit download (not in git).
+- `data/fallingfruit/spots.db`: the spots table built from it, in git so the online version has
+  it too. Its license and credits are in `data/fallingfruit/NOTICE.md`.
 
 ## Changing the species list
 
@@ -105,9 +115,20 @@ Botany, and the public-domain U.S. Army survival manual FM 3-05.70). Where a sur
 less cautious than a learning app should be, the app stays cautious. It is still a study aid, not
 a field guide.
 
+## Switching a service off without changing code
+
+Nominatim's policy asks that an app can switch services at any time. Set these as environment
+variables, or as root-level keys in the Streamlit Cloud app's Secrets box:
+
+- `FORAGE_GEOCODER_URL`: another geocoding service address, or `""` to turn place-name search off
+  (coordinates still work).
+- `FORAGE_USER_AGENT`: the name the app gives itself in requests.
+- `FORAGE_MODE`: `local` or `online`, to force a version.
+
 ## Project rules
 
 - Use `uv` for everything Python (no pip, venv or conda).
 - Keep `pyproject.toml` and `requirements.txt` in sync.
 - No secrets are needed. If one ever is, it goes in `.streamlit/secrets.toml`, which git ignores.
-- This is a private app: nothing goes to GitHub or Streamlit Community Cloud unless you decide to.
+- Updates reach GitHub in two steps, each with the owner's OK: the `dev` branch first, then `main`
+  (which Streamlit Community Cloud deploys).

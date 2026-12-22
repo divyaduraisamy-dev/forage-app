@@ -2,10 +2,12 @@
 
 [app]
 # Every request names the app. No personal details go in here.
-user_agent = "forage-learning-app/0.1 (private, non-commercial learning app)"
+user_agent = "forage-learning-app/0.1 (non-commercial learning app)"
 
 [geocoder]
-# Turns a typed town, park or trail into a map point.
+# Turns a typed town, park or trail into a map point. To switch services or turn this off
+# without changing code, set FORAGE_GEOCODER_URL (empty turns it off) as an environment
+# variable or a root-level key in Streamlit's Secrets box.
 # OpenStreetMap Nominatim. Usage policy you agreed to follow:
 #   https://operations.osmfoundation.org/policies/nominatim/
 # (at most 1 request a second, app named in each request, results cached,

@@ -6,13 +6,17 @@ import pandas as pd
 import streamlit as st
 
 from forage import srs, ui
-from forage.progress import Progress
+from forage.mode import is_online
 from forage.species import DANGERS, RISKS, catalog, months_label
 
 today = dt.date.today()
 cat = catalog()
-prog = Progress()
-cards = {c["species_id"]: c for c in prog.cards()}
+if is_online():
+    cards = {}
+else:
+    from forage.progress import Progress
+
+    cards = {c["species_id"]: c for c in Progress().cards()}
 
 st.title("Library")
 ui.safety_banner()
@@ -31,7 +35,8 @@ with edibles_tab:
     risks = f3.pills("Risk", list(RISKS), format_func=lambda r: RISKS[r][0], selection_mode="multi")
     t1, t2 = st.columns(2)
     season_only = t1.toggle("In season now")
-    learned_only = t2.toggle("Only ones I've learned")
+    learned_only = t2.toggle("Only ones I've learned", disabled=not cards and is_online(),
+                             help="Needs saved progress, so it works in the app on your computer.")
 
     shown = []
     for s in cat.edibles:

@@ -1,15 +1,21 @@
 # Forage app: instructions for Claude Code
 
-A private learning app for identifying foraged plants and mushrooms. Read README.md first.
+A learning app for identifying foraged plants and mushrooms. It runs locally with saved
+progress, and online (Streamlit Community Cloud, public) without saved progress; see
+forage/mode.py. Read README.md first.
 
 ## Setup and running
 - Use `uv` for Python and dependencies. Never use pip, venv, conda or another environment tool.
-- Run: `uv run streamlit run app.py --server.port 8565 --server.headless true` (preview config:
-  `.claude/launch.json`, name "forage-app").
+- Run: `uv run streamlit run app.py --server.port 8565 --server.headless true --server.address localhost`
+  (preview config: `.claude/launch.json`, name "forage-app"). Keep `--server.address` out of
+  `.streamlit/config.toml`, because Streamlit Cloud reads that file too.
 - Keep `pyproject.toml` and `requirements.txt` in sync. Don't delete `requirements.txt`.
 - Tests: `uv run pytest`. After any change to `data/species.toml`, run
   `uv run python scripts/verify_species.py` first.
-- Private app: never create a GitHub repo, push, publish or deploy unless the user asks.
+- Pushing: two steps, each with the user's OK. `dev` first, then `main` (Streamlit Cloud deploys
+  `main`). Commits use the GitHub no-reply email, not a personal one.
+- Online version: nothing may depend on saved files (Community Cloud wipes them on sleep and
+  restart); progress features only run locally.
 
 ## Safety (the most important part)
 - Every edible keeps its dangerous lookalikes, a warning sign and how to tell them apart, plus

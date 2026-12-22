@@ -49,6 +49,11 @@ def looks_like_street_address(text: str) -> bool:
     return bool(_HOUSE_NUMBER.match(text or ""))
 
 
+def enabled() -> bool:
+    """False when the place-name service has been switched off (FORAGE_GEOCODER_URL = "")."""
+    return bool(GEOCODER_URL.strip())
+
+
 def normalize(text: str) -> str:
     return " ".join((text or "").split()).strip()
 

@@ -180,3 +180,27 @@ def test_nearby_counts_roll_species_up_to_genus(monkeypatch, tmp_path):
 def test_distance_km():
     # Albany to Syracuse is about 200 km in a straight line.
     assert 195 < fallingfruit.distance_km(42.6526, -73.7562, 43.0481, -76.1474) < 205
+
+
+# --- local vs online --------------------------------------------------------------------
+def test_local_or_online(monkeypatch):
+    from forage import mode
+
+    assert mode.is_local_url("http://localhost:8565/")
+    assert mode.is_local_url("http://127.0.0.1:8565/library")
+    assert mode.is_local_url("http://forage.localhost:8565")
+    assert mode.is_local_url(None)  # no browser: scripts and tests count as local
+    assert not mode.is_local_url("https://forage-app.streamlit.app/")
+    assert not mode.is_local_url("https://localhost.example.com/")
+
+    monkeypatch.setenv("FORAGE_MODE", "online")
+    assert mode.is_online()
+    monkeypatch.setenv("FORAGE_MODE", "local")
+    assert not mode.is_online()
+
+
+def test_place_search_can_be_switched_off(monkeypatch):
+    monkeypatch.setattr(geocode, "GEOCODER_URL", "")
+    assert not geocode.enabled()
+    monkeypatch.setattr(geocode, "GEOCODER_URL", "https://nominatim.openstreetmap.org/search")
+    assert geocode.enabled()

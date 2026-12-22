@@ -3,6 +3,7 @@
 import streamlit as st
 
 from forage import fallingfruit, geocode, ui
+from forage.mode import is_online
 from forage.species import catalog, taxa_checked_on, usda
 
 cat = catalog()
@@ -46,7 +47,8 @@ st.markdown(
   dangerous lookalike, pick the warning sign, and season questions.
 - **Spaced review:** a right answer on a review day moves a species up a box, so the next review
   waits longer (1, 3, 7, 14, 30, then 60 days). A miss brings it back tomorrow.
-- **Your progress** stays on this computer, in `data/progress.db`.
+- **Your progress** stays on your own computer, in `data/progress.db`. The online version
+  (on Streamlit Community Cloud) has the library, nearby search and practice, and saves nothing.
 """
 )
 
@@ -76,6 +78,8 @@ st.markdown(
   the states and provinces where it's recorded, and notes USDA's name when it differs. Citation:
   {usda()["citation"] or "USDA PLANTS (not matched yet)"}
 - **Map tiles:** © OpenStreetMap contributors, © CARTO.
+- **Hosting:** the online version runs on Streamlit Community Cloud, which keeps its own usage
+  statistics.
 - **References on cards:** iNaturalist, USDA PLANTS, Go Botany (Native Plant Trust) and
   Wikipedia.
 """
