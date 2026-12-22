@@ -1,0 +1,565 @@
+{
+  "source": "USDA, NRCS. PLANTS Database. Complete PLANTS Checklist.",
+  "citation": "Natural Resources Conservation Service. PLANTS Database. United States Department of Agriculture. Accessed 2026-12-22, from https://plants.usda.gov.",
+  "accessed": "2026-12-22",
+  "plants": {
+    "dandelion": {
+      "symbol": "TAOF",
+      "usda_name": "Taraxacum officinale",
+      "usda_name_with_author": "Taraxacum officinale F.H. Wigg.",
+      "usda_common_name": "common dandelion",
+      "family": "Asteraceae",
+      "matched": "accepted",
+      "url": "https://plants.usda.gov/plant-profile/TAOF"
+    },
+    "chicory": {
+      "symbol": "CIIN",
+      "usda_name": "Cichorium intybus",
+      "usda_name_with_author": "Cichorium intybus L.",
+      "usda_common_name": "chicory",
+      "family": "Asteraceae",
+      "matched": "accepted",
+      "url": "https://plants.usda.gov/plant-profile/CIIN"
+    },
+    "wild-strawberry": {
+      "symbol": "FRVI",
+      "usda_name": "Fragaria virginiana",
+      "usda_name_with_author": "Fragaria virginiana Duchesne",
+      "usda_common_name": "Virginia strawberry",
+      "family": "Rosaceae",
+      "matched": "accepted",
+      "url": "https://plants.usda.gov/plant-profile/FRVI"
+    },
+    "black-raspberry": {
+      "symbol": "RUOC",
+      "usda_name": "Rubus occidentalis",
+      "usda_name_with_author": "Rubus occidentalis L.",
+      "usda_common_name": "black raspberry",
+      "family": "Rosaceae",
+      "matched": "accepted",
+      "url": "https://plants.usda.gov/plant-profile/RUOC"
+    },
+    "common-blackberry": {
+      "symbol": "RUAL",
+      "usda_name": "Rubus allegheniensis",
+      "usda_name_with_author": "Rubus allegheniensis Porter",
+      "usda_common_name": "Allegheny blackberry",
+      "family": "Rosaceae",
+      "matched": "accepted",
+      "url": "https://plants.usda.gov/plant-profile/RUAL"
+    },
+    "wood-sorrel": {
+      "symbol": "OXST",
+      "usda_name": "Oxalis stricta",
+      "usda_name_with_author": "Oxalis stricta L.",
+      "usda_common_name": "common yellow oxalis",
+      "family": "Oxalidaceae",
+      "matched": "accepted",
+      "url": "https://plants.usda.gov/plant-profile/OXST"
+    },
+    "mulberries": {
+      "symbol": "MORUS",
+      "usda_name": "Morus",
+      "usda_name_with_author": "Morus L.",
+      "usda_common_name": "mulberry",
+      "family": "Moraceae",
+      "matched": "accepted",
+      "url": "https://plants.usda.gov/plant-profile/MORUS"
+    },
+    "highbush-blueberry": {
+      "symbol": "VACO",
+      "usda_name": "Vaccinium corymbosum",
+      "usda_name_with_author": "Vaccinium corymbosum L.",
+      "usda_common_name": "highbush blueberry",
+      "family": "Ericaceae",
+      "matched": "accepted",
+      "url": "https://plants.usda.gov/plant-profile/VACO"
+    },
+    "serviceberry": {
+      "symbol": "AMELA",
+      "usda_name": "Amelanchier",
+      "usda_name_with_author": "Amelanchier Medik.",
+      "usda_common_name": "serviceberry",
+      "family": "Rosaceae",
+      "matched": "accepted",
+      "url": "https://plants.usda.gov/plant-profile/AMELA"
+    },
+    "black-walnut": {
+      "symbol": "JUNI",
+      "usda_name": "Juglans nigra",
+      "usda_name_with_author": "Juglans nigra L.",
+      "usda_common_name": "black walnut",
+      "family": "Juglandaceae",
+      "matched": "accepted",
+      "url": "https://plants.usda.gov/plant-profile/JUNI"
+    },
+    "shagbark-hickory": {
+      "symbol": "CAOV2",
+      "usda_name": "Carya ovata",
+      "usda_name_with_author": "Carya ovata (Mill.) K. Koch",
+      "usda_common_name": "shagbark hickory",
+      "family": "Juglandaceae",
+      "matched": "accepted",
+      "url": "https://plants.usda.gov/plant-profile/CAOV2"
+    },
+    "apples": {
+      "symbol": "MALUS",
+      "usda_name": "Malus",
+      "usda_name_with_author": "Malus Mill.",
+      "usda_common_name": "apple",
+      "family": "Rosaceae",
+      "matched": "accepted",
+      "url": "https://plants.usda.gov/plant-profile/MALUS"
+    },
+    "wild-roses": {
+      "symbol": "ROSA5",
+      "usda_name": "Rosa",
+      "usda_name_with_author": "Rosa L.",
+      "usda_common_name": "rose",
+      "family": "Rosaceae",
+      "matched": "accepted",
+      "url": "https://plants.usda.gov/plant-profile/ROSA5"
+    },
+    "garlic-mustard": {
+      "symbol": "ALPE4",
+      "usda_name": "Alliaria petiolata",
+      "usda_name_with_author": "Alliaria petiolata (M. Bieb.) Cavara & Grande",
+      "usda_common_name": "garlic mustard",
+      "family": "Brassicaceae",
+      "matched": "accepted",
+      "url": "https://plants.usda.gov/plant-profile/ALPE4"
+    },
+    "violet": {
+      "symbol": "VISO",
+      "usda_name": "Viola sororia",
+      "usda_name_with_author": "Viola sororia Willd.",
+      "usda_common_name": "common blue violet",
+      "family": "Violaceae",
+      "matched": "accepted",
+      "url": "https://plants.usda.gov/plant-profile/VISO"
+    },
+    "chickweed": {
+      "symbol": "STME2",
+      "usda_name": "Stellaria media",
+      "usda_name_with_author": "Stellaria media (L.) Vill.",
+      "usda_common_name": "common chickweed",
+      "family": "Caryophyllaceae",
+      "matched": "accepted",
+      "url": "https://plants.usda.gov/plant-profile/STME2"
+    },
+    "purslane": {
+      "symbol": "POOL",
+      "usda_name": "Portulaca oleracea",
+      "usda_name_with_author": "Portulaca oleracea L.",
+      "usda_common_name": "little hogweed",
+      "family": "Portulacaceae",
+      "matched": "accepted",
+      "url": "https://plants.usda.gov/plant-profile/POOL"
+    },
+    "stinging-nettle": {
+      "symbol": "URDI",
+      "usda_name": "Urtica dioica",
+      "usda_name_with_author": "Urtica dioica L.",
+      "usda_common_name": "stinging nettle",
+      "family": "Urticaceae",
+      "matched": "accepted",
+      "url": "https://plants.usda.gov/plant-profile/URDI"
+    },
+    "lambs-quarters": {
+      "symbol": "CHAL7",
+      "usda_name": "Chenopodium album",
+      "usda_name_with_author": "Chenopodium album L.",
+      "usda_common_name": "lambsquarters",
+      "family": "Chenopodiaceae",
+      "matched": "accepted",
+      "url": "https://plants.usda.gov/plant-profile/CHAL7"
+    },
+    "staghorn-sumac": {
+      "symbol": "RHTY",
+      "usda_name": "Rhus typhina",
+      "usda_name_with_author": "Rhus typhina L.",
+      "usda_common_name": "staghorn sumac",
+      "family": "Anacardiaceae",
+      "matched": "accepted",
+      "url": "https://plants.usda.gov/plant-profile/RHTY"
+    },
+    "fiddleheads": {
+      "symbol": "MAST",
+      "usda_name": "Matteuccia struthiopteris",
+      "usda_name_with_author": "Matteuccia struthiopteris (L.) Todaro",
+      "usda_common_name": "ostrich fern",
+      "family": "Dryopteridaceae",
+      "matched": "accepted",
+      "url": "https://plants.usda.gov/plant-profile/MAST"
+    },
+    "ramps": {
+      "symbol": "ALTR3",
+      "usda_name": "Allium tricoccum",
+      "usda_name_with_author": "Allium tricoccum Aiton",
+      "usda_common_name": "ramp",
+      "family": "Liliaceae",
+      "matched": "accepted",
+      "url": "https://plants.usda.gov/plant-profile/ALTR3"
+    },
+    "wild-grape": {
+      "symbol": "VIRI",
+      "usda_name": "Vitis riparia",
+      "usda_name_with_author": "Vitis riparia Michx.",
+      "usda_common_name": "riverbank grape",
+      "family": "Vitaceae",
+      "matched": "accepted",
+      "url": "https://plants.usda.gov/plant-profile/VIRI"
+    },
+    "elderberry": {
+      "symbol": "SANIC4",
+      "usda_name": "Sambucus nigra ssp. canadensis",
+      "usda_name_with_author": "Sambucus nigra L. ssp. canadensis (L.) R. Bolli",
+      "usda_common_name": "American black elderberry",
+      "family": "Caprifoliaceae",
+      "matched": "synonym",
+      "url": "https://plants.usda.gov/plant-profile/SANIC4"
+    },
+    "black-cherry": {
+      "symbol": "PRSE2",
+      "usda_name": "Prunus serotina",
+      "usda_name_with_author": "Prunus serotina Ehrh.",
+      "usda_common_name": "black cherry",
+      "family": "Rosaceae",
+      "matched": "accepted",
+      "url": "https://plants.usda.gov/plant-profile/PRSE2"
+    },
+    "cattail": {
+      "symbol": "TYLA",
+      "usda_name": "Typha latifolia",
+      "usda_name_with_author": "Typha latifolia L.",
+      "usda_common_name": "broadleaf cattail",
+      "family": "Typhaceae",
+      "matched": "accepted",
+      "url": "https://plants.usda.gov/plant-profile/TYLA"
+    },
+    "wintergreen": {
+      "symbol": "GAPR2",
+      "usda_name": "Gaultheria procumbens",
+      "usda_name_with_author": "Gaultheria procumbens L.",
+      "usda_common_name": "eastern teaberry",
+      "family": "Ericaceae",
+      "matched": "accepted",
+      "url": "https://plants.usda.gov/plant-profile/GAPR2"
+    },
+    "black-locust": {
+      "symbol": "ROPS",
+      "usda_name": "Robinia pseudoacacia",
+      "usda_name_with_author": "Robinia pseudoacacia L.",
+      "usda_common_name": "black locust",
+      "family": "Fabaceae",
+      "matched": "accepted",
+      "url": "https://plants.usda.gov/plant-profile/ROPS"
+    },
+    "common-milkweed": {
+      "symbol": "ASSY",
+      "usda_name": "Asclepias syriaca",
+      "usda_name_with_author": "Asclepias syriaca L.",
+      "usda_common_name": "common milkweed",
+      "family": "Asclepiadaceae",
+      "matched": "accepted",
+      "url": "https://plants.usda.gov/plant-profile/ASSY"
+    },
+    "wild-carrot": {
+      "symbol": "DACA6",
+      "usda_name": "Daucus carota",
+      "usda_name_with_author": "Daucus carota L.",
+      "usda_common_name": "Queen Anne's lace",
+      "family": "Apiaceae",
+      "matched": "accepted",
+      "url": "https://plants.usda.gov/plant-profile/DACA6"
+    },
+    "cats-ear": {
+      "symbol": "HYRA3",
+      "usda_name": "Hypochaeris radicata",
+      "usda_name_with_author": "Hypochaeris radicata L.",
+      "usda_common_name": "hairy cat's ear",
+      "family": "Asteraceae",
+      "matched": "accepted",
+      "url": "https://plants.usda.gov/plant-profile/HYRA3"
+    },
+    "mock-strawberry": {
+      "symbol": "DUIN2",
+      "usda_name": "Duchesnea indica",
+      "usda_name_with_author": "Duchesnea indica (Andrews) Teschem.",
+      "usda_common_name": "Indian strawberry",
+      "family": "Rosaceae",
+      "matched": "synonym",
+      "url": "https://plants.usda.gov/plant-profile/DUIN2"
+    },
+    "white-clover": {
+      "symbol": "TRRE3",
+      "usda_name": "Trifolium repens",
+      "usda_name_with_author": "Trifolium repens L.",
+      "usda_common_name": "white clover",
+      "family": "Fabaceae",
+      "matched": "accepted",
+      "url": "https://plants.usda.gov/plant-profile/TRRE3"
+    },
+    "pokeweed": {
+      "symbol": "PHAM4",
+      "usda_name": "Phytolacca americana",
+      "usda_name_with_author": "Phytolacca americana L.",
+      "usda_common_name": "American pokeweed",
+      "family": "Phytolaccaceae",
+      "matched": "accepted",
+      "url": "https://plants.usda.gov/plant-profile/PHAM4"
+    },
+    "common-buckthorn": {
+      "symbol": "RHCA3",
+      "usda_name": "Rhamnus cathartica",
+      "usda_name_with_author": "Rhamnus cathartica L.",
+      "usda_common_name": "common buckthorn",
+      "family": "Rhamnaceae",
+      "matched": "accepted",
+      "url": "https://plants.usda.gov/plant-profile/RHCA3"
+    },
+    "horse-chestnut": {
+      "symbol": "AEHI",
+      "usda_name": "Aesculus hippocastanum",
+      "usda_name_with_author": "Aesculus hippocastanum L.",
+      "usda_common_name": "horse chestnut",
+      "family": "Hippocastanaceae",
+      "matched": "accepted",
+      "url": "https://plants.usda.gov/plant-profile/AEHI"
+    },
+    "bittersweet-nightshade": {
+      "symbol": "SODU",
+      "usda_name": "Solanum dulcamara",
+      "usda_name_with_author": "Solanum dulcamara L.",
+      "usda_common_name": "climbing nightshade",
+      "family": "Solanaceae",
+      "matched": "accepted",
+      "url": "https://plants.usda.gov/plant-profile/SODU"
+    },
+    "asiatic-bittersweet": {
+      "symbol": "CEOR7",
+      "usda_name": "Celastrus orbiculatus",
+      "usda_name_with_author": "Celastrus orbiculatus Thunb.",
+      "usda_common_name": "Oriental bittersweet",
+      "family": "Celastraceae",
+      "matched": "accepted",
+      "url": "https://plants.usda.gov/plant-profile/CEOR7"
+    },
+    "lesser-celandine": {
+      "symbol": "RAFI",
+      "usda_name": "Ranunculus ficaria",
+      "usda_name_with_author": "Ranunculus ficaria L.",
+      "usda_common_name": "fig buttercup",
+      "family": "Ranunculaceae",
+      "matched": "synonym",
+      "url": "https://plants.usda.gov/plant-profile/RAFI"
+    },
+    "scarlet-pimpernel": {
+      "symbol": "ANAR",
+      "usda_name": "Anagallis arvensis",
+      "usda_name_with_author": "Anagallis arvensis L.",
+      "usda_common_name": "scarlet pimpernel",
+      "family": "Primulaceae",
+      "matched": "synonym",
+      "url": "https://plants.usda.gov/plant-profile/ANAR"
+    },
+    "spotted-spurge": {
+      "symbol": "CHMA15",
+      "usda_name": "Chamaesyce maculata",
+      "usda_name_with_author": "Chamaesyce maculata (L.) Small",
+      "usda_common_name": "spotted sandmat",
+      "family": "Euphorbiaceae",
+      "matched": "synonym",
+      "url": "https://plants.usda.gov/plant-profile/CHMA15"
+    },
+    "wood-nettle": {
+      "symbol": "LACA3",
+      "usda_name": "Laportea canadensis",
+      "usda_name_with_author": "Laportea canadensis (L.) Weddell",
+      "usda_common_name": "Canadian woodnettle",
+      "family": "Urticaceae",
+      "matched": "accepted",
+      "url": "https://plants.usda.gov/plant-profile/LACA3"
+    },
+    "purple-dead-nettle": {
+      "symbol": "LAPU2",
+      "usda_name": "Lamium purpureum",
+      "usda_name_with_author": "Lamium purpureum L.",
+      "usda_common_name": "purple deadnettle",
+      "family": "Lamiaceae",
+      "matched": "accepted",
+      "url": "https://plants.usda.gov/plant-profile/LAPU2"
+    },
+    "eastern-black-nightshade": {
+      "symbol": "SOPT7",
+      "usda_name": "Solanum ptycanthum",
+      "usda_name_with_author": "Solanum ptycanthum Dunal",
+      "usda_common_name": "West Indian nightshade",
+      "family": "Solanaceae",
+      "matched": "synonym",
+      "url": "https://plants.usda.gov/plant-profile/SOPT7"
+    },
+    "poison-sumac": {
+      "symbol": "TOVE",
+      "usda_name": "Toxicodendron vernix",
+      "usda_name_with_author": "Toxicodendron vernix (L.) Kuntze",
+      "usda_common_name": "poison sumac",
+      "family": "Anacardiaceae",
+      "matched": "accepted",
+      "url": "https://plants.usda.gov/plant-profile/TOVE"
+    },
+    "tree-of-heaven": {
+      "symbol": "AIAL",
+      "usda_name": "Ailanthus altissima",
+      "usda_name_with_author": "Ailanthus altissima (Mill.) Swingle",
+      "usda_common_name": "tree of heaven",
+      "family": "Simaroubaceae",
+      "matched": "accepted",
+      "url": "https://plants.usda.gov/plant-profile/AIAL"
+    },
+    "bracken-fern": {
+      "symbol": "PTAQ",
+      "usda_name": "Pteridium aquilinum",
+      "usda_name_with_author": "Pteridium aquilinum (L.) Kuhn",
+      "usda_common_name": "western brackenfern",
+      "family": "Dennstaedtiaceae",
+      "matched": "accepted",
+      "url": "https://plants.usda.gov/plant-profile/PTAQ"
+    },
+    "cinnamon-fern": {
+      "symbol": "OSCI",
+      "usda_name": "Osmunda cinnamomea",
+      "usda_name_with_author": "Osmunda cinnamomea L.",
+      "usda_common_name": "cinnamon fern",
+      "family": "Osmundaceae",
+      "matched": "synonym",
+      "url": "https://plants.usda.gov/plant-profile/OSCI"
+    },
+    "lily-of-the-valley": {
+      "symbol": "COMA7",
+      "usda_name": "Convallaria majalis",
+      "usda_name_with_author": "Convallaria majalis L.",
+      "usda_common_name": "European lily of the valley",
+      "family": "Liliaceae",
+      "matched": "accepted",
+      "url": "https://plants.usda.gov/plant-profile/COMA7"
+    },
+    "false-hellebore": {
+      "symbol": "VEVI",
+      "usda_name": "Veratrum viride",
+      "usda_name_with_author": "Veratrum viride Aiton",
+      "usda_common_name": "green false hellebore",
+      "family": "Liliaceae",
+      "matched": "accepted",
+      "url": "https://plants.usda.gov/plant-profile/VEVI"
+    },
+    "canada-moonseed": {
+      "symbol": "MECA3",
+      "usda_name": "Menispermum canadense",
+      "usda_name_with_author": "Menispermum canadense L.",
+      "usda_common_name": "common moonseed",
+      "family": "Menispermaceae",
+      "matched": "accepted",
+      "url": "https://plants.usda.gov/plant-profile/MECA3"
+    },
+    "virginia-creeper": {
+      "symbol": "PAQU2",
+      "usda_name": "Parthenocissus quinquefolia",
+      "usda_name_with_author": "Parthenocissus quinquefolia (L.) Planch.",
+      "usda_common_name": "Virginia creeper",
+      "family": "Vitaceae",
+      "matched": "accepted",
+      "url": "https://plants.usda.gov/plant-profile/PAQU2"
+    },
+    "porcelain-berry": {
+      "symbol": "AMBR7",
+      "usda_name": "Ampelopsis brevipedunculata",
+      "usda_name_with_author": "Ampelopsis brevipedunculata (Maxim.) Trautv.",
+      "usda_common_name": "Amur peppervine",
+      "family": "Vitaceae",
+      "matched": "accepted",
+      "url": "https://plants.usda.gov/plant-profile/AMBR7"
+    },
+    "water-hemlock": {
+      "symbol": "CIMA2",
+      "usda_name": "Cicuta maculata",
+      "usda_name_with_author": "Cicuta maculata L.",
+      "usda_common_name": "spotted water hemlock",
+      "family": "Apiaceae",
+      "matched": "accepted",
+      "url": "https://plants.usda.gov/plant-profile/CIMA2"
+    },
+    "red-elderberry": {
+      "symbol": "SARA2",
+      "usda_name": "Sambucus racemosa",
+      "usda_name_with_author": "Sambucus racemosa L.",
+      "usda_common_name": "red elderberry",
+      "family": "Caprifoliaceae",
+      "matched": "accepted",
+      "url": "https://plants.usda.gov/plant-profile/SARA2"
+    },
+    "blue-flag-iris": {
+      "symbol": "IRVE2",
+      "usda_name": "Iris versicolor",
+      "usda_name_with_author": "Iris versicolor L.",
+      "usda_common_name": "harlequin blueflag",
+      "family": "Iridaceae",
+      "matched": "accepted",
+      "url": "https://plants.usda.gov/plant-profile/IRVE2"
+    },
+    "partridgeberry": {
+      "symbol": "MIRE",
+      "usda_name": "Mitchella repens",
+      "usda_name_with_author": "Mitchella repens L.",
+      "usda_common_name": "partridgeberry",
+      "family": "Rubiaceae",
+      "matched": "accepted",
+      "url": "https://plants.usda.gov/plant-profile/MIRE"
+    },
+    "wisteria": {
+      "symbol": "WISTE",
+      "usda_name": "Wisteria",
+      "usda_name_with_author": "Wisteria Nutt.",
+      "usda_common_name": "wisteria",
+      "family": "Fabaceae",
+      "matched": "accepted",
+      "url": "https://plants.usda.gov/plant-profile/WISTE"
+    },
+    "dogbane": {
+      "symbol": "APCA",
+      "usda_name": "Apocynum cannabinum",
+      "usda_name_with_author": "Apocynum cannabinum L.",
+      "usda_common_name": "Indianhemp",
+      "family": "Apocynaceae",
+      "matched": "accepted",
+      "url": "https://plants.usda.gov/plant-profile/APCA"
+    },
+    "fools-parsley": {
+      "symbol": "AECY2",
+      "usda_name": "Aethusa cynapium",
+      "usda_name_with_author": "Aethusa cynapium L.",
+      "usda_common_name": "fool's parsley",
+      "family": "Apiaceae",
+      "matched": "accepted",
+      "url": "https://plants.usda.gov/plant-profile/AECY2"
+    },
+    "boston-ivy": {
+      "symbol": "PATR6",
+      "usda_name": "Parthenocissus tricuspidata",
+      "usda_name_with_author": "Parthenocissus tricuspidata (Siebold & Zucc.) Planch.",
+      "usda_common_name": "Boston ivy",
+      "family": "Vitaceae",
+      "matched": "accepted",
+      "url": "https://plants.usda.gov/plant-profile/PATR6"
+    },
+    "poison-hemlock": {
+      "symbol": "COMA2",
+      "usda_name": "Conium maculatum",
+      "usda_name_with_author": "Conium maculatum L.",
+      "usda_common_name": "poison hemlock",
+      "family": "Apiaceae",
+      "matched": "accepted",
+      "url": "https://plants.usda.gov/plant-profile/COMA2"
+    }
+  }
+}

@@ -8,7 +8,7 @@ from dataclasses import dataclass
 from functools import lru_cache
 from pathlib import Path
 
-from forage.settings import SPECIES_FILE, TAXA_FILE
+from forage.settings import SPECIES_FILE, TAXA_FILE, USDA_FILE
 
 RISKS = {
     "beginner": (
@@ -234,6 +234,15 @@ def load_taxa(path: Path = TAXA_FILE) -> dict[str, dict]:
 @lru_cache(maxsize=1)
 def taxa() -> dict[str, dict]:
     return load_taxa()
+
+
+@lru_cache(maxsize=1)
+def usda() -> dict:
+    """USDA PLANTS names and links for the app's plants (from scripts/add_usda_plants.py)."""
+    if not USDA_FILE.exists():
+        return {"plants": {}, "citation": ""}
+    with open(USDA_FILE, encoding="utf-8") as f:
+        return json.load(f)
 
 
 def taxa_checked_on(path: Path = TAXA_FILE) -> str:

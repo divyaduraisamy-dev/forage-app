@@ -3,7 +3,7 @@
 import streamlit as st
 
 from forage import fallingfruit, geocode, ui
-from forage.species import catalog, taxa_checked_on
+from forage.species import catalog, taxa_checked_on, usda
 
 cat = catalog()
 
@@ -28,6 +28,8 @@ st.markdown(
   wildlife.
 - **Try new foods carefully:** a small amount the first time, cooked when the card says so, and
   not if you're pregnant or have allergies the card mentions.
+- **Skip the "universal edibility test"** from survival manuals for unknown plants. It's meant for
+  emergencies, and a small taste of a plant like water hemlock can kill.
 """
 )
 
@@ -52,7 +54,9 @@ st.markdown("## Where the data comes from")
 st.markdown(
     f"""
 - **Species text:** written for this app in plain language (not copied from any book or site),
-  and checked against reputable sources. Every card links to its references to check yourself.
+  and checked against reputable sources: university extension services, Health Canada, Go Botany,
+  and the U.S. Army survival manual FM 3-05.70 (public domain). Where a survival manual is less
+  cautious (pokeweed, for one), the app stays cautious. Every card links to its references.
 - **Names and IDs:** each species is matched to iNaturalist by its exact scientific name by
   `scripts/verify_species.py` (last checked: {taxa_checked_on() or "never"}).
 - **Photos:** [iNaturalist](https://www.inaturalist.org) research-grade observations with open
@@ -68,8 +72,12 @@ st.markdown(
   ({fallingfruit.meta().get("downloaded", "not downloaded yet")}), licensed
   [CC BY-NC-SA 4.0]({fallingfruit.LICENSE_URL}) unless a source says otherwise. Each spot keeps
   its author and source. Falling Fruit doesn't guarantee its data.
+- **USDA names and state maps:** each plant card links to its USDA PLANTS profile, which shows
+  the states and provinces where it's recorded, and notes USDA's name when it differs. Citation:
+  {usda()["citation"] or "USDA PLANTS (not matched yet)"}
 - **Map tiles:** © OpenStreetMap contributors, © CARTO.
-- **References on cards:** iNaturalist, Wikipedia and Go Botany (Native Plant Trust).
+- **References on cards:** iNaturalist, USDA PLANTS, Go Botany (Native Plant Trust) and
+  Wikipedia.
 """
 )
 

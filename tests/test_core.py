@@ -30,6 +30,18 @@ def test_every_species_is_verified_against_inaturalist(cat):
         assert record["iconic"] == ("Fungi" if cat.get(sid).kind == "mushroom" else "Plantae")
 
 
+def test_every_plant_has_a_usda_record(cat):
+    from forage.species import usda
+
+    plants = usda()["plants"]
+    for s in cat.by_id.values():
+        if s.kind == "plant":
+            assert s.id in plants, f"{s.id}: run scripts/add_usda_plants.py"
+            assert plants[s.id]["url"].startswith("https://plants.usda.gov/plant-profile/")
+        else:
+            assert s.id not in plants
+
+
 def test_mushrooms_and_deadly_lookalikes_are_never_beginner(cat):
     for s in cat.edibles:
         if s.kind == "mushroom":

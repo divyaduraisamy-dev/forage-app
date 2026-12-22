@@ -120,6 +120,7 @@ features = [
   "Spreads across the ground by runners",
 ]
 safety = [
+  "Pick only from plants with white flowers: that rules out mock strawberry and other lookalikes.",
   "Few risks once you are sure of the ID; pick away from sprayed lawns and busy roads.",
 ]
 harvest = "Berries are small and few: leave some for wildlife."
@@ -396,7 +397,7 @@ features = [
   "The dried remains of the flower at the bottom of the fruit",
 ]
 safety = [
-  "Don't eat lots of seeds: they contain cyanide-forming compounds.",
+  "Don't eat the seeds: they contain cyanide-forming compounds.",
   "Street and park trees may be sprayed; ask before eating.",
 ]
 harvest = "Many old and city trees are public; respect private yards."
@@ -732,6 +733,7 @@ features = [
 safety = [
   "Smell each leaf on its own: once your hands smell of onion, the smell test stops working.",
   "Lily of the valley and false hellebore grow in the same woods and are poisonous. Check the whole plant, not just a leaf.",
+  "Anything onion-like without an onion smell is out: several bulb plants, such as death camas, are deadly and don't smell of onion.",
 ]
 harvest = "Ramps take years to mature. Take one leaf per plant and leave the bulb. Picking is banned or limited in some places, including Québec and some national parks."
 
@@ -1013,8 +1015,8 @@ harvest = "Learn it so you can recognize its deadly relatives; leave the harvest
 
   [[species.lookalikes]]
   id = "poison-hemlock"
-  sign = "Smooth, hairless stems with purple blotches, and a musty, mousy smell"
-  tell_apart = "Poison hemlock has smooth, hairless stems with purple spots, often grows 1.5 to 3 m tall, and smells musty when crushed. It lacks wild carrot's hairy stems and its ruff of feathery bracts."
+  sign = "Smooth, hairless stems (often, but not always, with purple blotches) and a musty, mousy smell"
+  tell_apart = "Poison hemlock has smooth, hairless stems. Purple spots are common but not always there, so go by the hairless stem and the smell, not the spots. It often grows 1.5 to 3 m tall, smells musty when crushed, and lacks wild carrot's hairy stems and its ruff of feathery bracts."
 
   [[species.lookalikes]]
   id = "water-hemlock"
@@ -1237,7 +1239,7 @@ rank = "species"
 kind = "plant"
 role = "lookalike"
 danger = "toxic"
-harm = "All parts are poisonous, young shoots included; the roots and seeds are worst. Vomiting and diarrhea, and in severe cases trouble breathing. Especially dangerous to children. Wear gloves: the sap can get in through cuts."
+harm = "All parts are poisonous, young shoots included; the roots and seeds are worst. Vomiting and diarrhea, and in severe cases trouble breathing. Especially dangerous to children. Wear gloves: the sap can get in through cuts. Some guides, including the U.S. Army survival manual, describe eating very young shoots boiled in two changes of water; poisonings still happen, so this app treats every part as poisonous."
 habitat = "Field edges, clearings, yards and disturbed ground"
 features = [
   "Thick, smooth, magenta-to-red stems up to 3 m tall",
@@ -1414,7 +1416,7 @@ rank = "species"
 kind = "plant"
 role = "lookalike"
 danger = "irritant"
-harm = "Causes a severe, blistering rash, worse than poison ivy. Smoke from burning it can damage the lungs."
+harm = "Causes a severe, blistering rash, worse than poison ivy, from any part at any time of year (even bare twigs in winter). Smoke from burning it can damage the lungs."
 habitat = "Swamps, bogs and wet woods"
 features = [
   "Leaves of 7 to 13 smooth-edged leaflets on reddish stalks",
@@ -1558,10 +1560,10 @@ rank = "species"
 kind = "plant"
 role = "lookalike"
 danger = "deadly"
-harm = "Among the most toxic plants in North America: seizures and death can follow within hours, even from a small piece of root."
+harm = "Among the most toxic plants in North America: seizures and death can follow within hours, even from a small piece of root. Its roots have been mistaken for wild parsnips."
 habitat = "Wet ground: ditches, marshes, wet meadows and stream banks"
 features = [
-  "Smooth, hollow stems, often streaked or blotched with purple",
+  "Smooth, hollow stems, often (not always) streaked or blotched with purple",
   "Leaflet veins that run to the notches between the teeth, not to the tips",
   "Umbrella-shaped clusters of small white flowers",
   "A thickened stem base with chambers inside (don't cut into it: it's the most poisonous part)",
@@ -1691,7 +1693,7 @@ danger = "deadly"
 harm = "Every part is poisonous: trembling, paralysis, and death when breathing stops."
 habitat = "Roadsides, ditches, field edges and stream banks"
 features = [
-  "Smooth, hairless stems with purple blotches",
+  "Smooth, hairless stems, often (not always) with purple blotches",
   "Tall (often 1.5 to 3 m), with lacy, fern-like, glossy leaves",
   "A musty, mousy smell when crushed",
   "Many small, umbrella-shaped clusters of white flowers",

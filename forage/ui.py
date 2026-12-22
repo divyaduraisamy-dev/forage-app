@@ -9,7 +9,7 @@ import sys
 import streamlit as st
 
 from forage import inat
-from forage.species import DANGERS, DANGEROUS, RISKS, Species, catalog, months_label, taxa
+from forage.species import DANGERS, DANGEROUS, RISKS, Species, catalog, months_label, taxa, usda
 
 POISON_HELP = "1-800-222-1222"
 RISK_COLORS = {"beginner": "green", "take-care": "orange", "experts-only": "red"}
@@ -133,12 +133,25 @@ def references(s: Species) -> None:
         links.append(f"[iNaturalist]({record['inat_url']})")
     if record.get("gobotany_url"):
         links.append(f"[Go Botany (Native Plant Trust)]({record['gobotany_url']})")
+    plant = usda()["plants"].get(s.id)
+    if plant:
+        links.append(f"[USDA PLANTS, with a state map]({plant['url']})")
     if record.get("wikipedia_url"):
         links.append(f"[Wikipedia]({record['wikipedia_url']})")
     if s.kind == "mushroom":
         links.append("[Find a mushroom club (NAMA)](https://namyco.org/)")
     if links:
         st.markdown("**Check it yourself:** " + " · ".join(links))
+
+
+def usda_name_note(s: Species) -> str:
+    """'USDA PLANTS lists it as Sambucus nigra ssp. canadensis.' when the names differ."""
+    plant = usda()["plants"].get(s.id)
+    if not plant or plant["usda_name"] == s.scientific:
+        return ""
+    words = plant["usda_name"].split()
+    styled = " ".join(w if w in {"ssp.", "var.", "subsp."} else f"*{w}*" for w in words)
+    return f"USDA PLANTS and some guides call it {styled}."
 
 
 def mushroom_rules() -> None:
@@ -197,6 +210,8 @@ def species_card(s: Species, *, learned: bool = False) -> None:
     if s.also_called:
         sub += f" · also called {s.also_called}"
     st.markdown(sub)
+    if note := usda_name_note(s):
+        st.caption(note)
     st.markdown(badges(s, learned))
     st.caption(f"{RISKS[s.risk][0]}: {RISKS[s.risk][1]}")
     if s.kind == "mushroom":
@@ -233,6 +248,8 @@ def lookalike_card(s: Species) -> None:
     cat = catalog()
     st.markdown(f"## {s.name}")
     st.markdown(f"*{s.scientific}*" + (f" · also called {s.also_called}" if s.also_called else ""))
+    if note := usda_name_note(s):
+        st.caption(note)
     st.markdown(badges(s))
     if s.kind == "mushroom":
         mushroom_rules()

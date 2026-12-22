@@ -90,13 +90,20 @@ uv run python -I scripts/import_fallingfruit.py data/fallingfruit/raw data/taxa.
 - **Falling Fruit** (https://fallingfruit.org/about/data): mapped trees and plants, licensed CC
   BY-NC-SA 4.0 unless a source says otherwise. Personal, non-commercial use with credit is fine.
   Each spot keeps its author and source. Falling Fruit doesn't guarantee its data.
+- **USDA PLANTS** (https://plants.usda.gov): each plant card links to its USDA profile, which
+  shows the states and provinces where it's recorded. `data/usda.json` comes from the Complete
+  PLANTS Checklist, public U.S. government data that USDA asks to be cited (the citation is on
+  the app's Safety & sources page). To refresh it with a newer checklist:
+  `uv run python -I scripts/add_usda_plants.py ~/Downloads/plantlst.txt`
 - **Go Botany** (Native Plant Trust) and **Wikipedia**: reference links on the cards.
 - **Not used:** ForageMap (no terms of use, license, API or download, so no permission to reuse
   its spots) and GBIF (not needed while iNaturalist covers sightings).
 
 The species text was written for this app in plain language, not copied from any book or site,
 and fact-checked against reputable sources (university extension services, Health Canada, Go
-Botany and others). It is still a study aid, not a field guide.
+Botany, and the public-domain U.S. Army survival manual FM 3-05.70). Where a survival manual is
+less cautious than a learning app should be, the app stays cautious. It is still a study aid, not
+a field guide.
 
 ## Project rules
 
