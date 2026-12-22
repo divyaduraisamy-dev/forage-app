@@ -44,11 +44,16 @@ with st.form("place-search"):
     )
     radius = st.select_slider("Search within", options=RADII, value=10, format_func=lambda r: f"{r} km")
     go = st.form_submit_button("Search", type="primary", icon=":material/search:")
+where = (
+    "Coordinates go only to this app (hosted on Streamlit Community Cloud) and, as a rounded "
+    "point, to iNaturalist."
+    if is_online()
+    else "Coordinates never leave your computer except as a rounded point sent to iNaturalist."
+)
 st.caption(
     "Type a town, park or trail, not a home address. Place names are looked up with "
     f"OpenStreetMap's Nominatim, one search per click, following its "
-    f"[usage policy]({geocode.POLICY_URL}). Coordinates never leave your computer except as a "
-    "rounded point sent to iNaturalist."
+    f"[usage policy]({geocode.POLICY_URL}). {where}"
 )
 
 if go:
