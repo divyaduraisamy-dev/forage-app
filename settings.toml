@@ -1,0 +1,20 @@
+# Outside services this app talks to. You can switch any of them here without changing code.
+
+[app]
+# Every request names the app. No personal details go in here.
+user_agent = "forage-learning-app/0.1 (private, non-commercial learning app)"
+
+[geocoder]
+# Turns a typed town, park or trail into a map point.
+# OpenStreetMap Nominatim. Usage policy you agreed to follow:
+#   https://operations.osmfoundation.org/policies/nominatim/
+# (at most 1 request a second, app named in each request, results cached,
+#  OSM credit shown, no search-as-you-type, no home addresses)
+url = "https://nominatim.openstreetmap.org/search"
+min_seconds_between_requests = 1.1
+
+[inaturalist]
+# Research-grade sightings and openly licensed photos.
+# iNaturalist asks apps to stay under 60 requests a minute and 10,000 a day.
+api = "https://api.inaturalist.org/v1"
+min_seconds_between_requests = 1.0

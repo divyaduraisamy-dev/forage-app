@@ -1,0 +1,1138 @@
+{
+  "checked_on": "2026-12-22",
+  "source": "iNaturalist API v1 taxa search by exact scientific name; Go Botany pages checked for each plant species",
+  "taxa": {
+    "dandelion": {
+      "taxon_id": 47602,
+      "name": "Taraxacum officinale",
+      "rank": "species",
+      "common_name": "common dandelion",
+      "iconic": "Plantae",
+      "inat_url": "https://www.inaturalist.org/taxa/47602",
+      "wikipedia_url": "http://en.wikipedia.org/wiki/Taraxacum_officinale",
+      "gobotany_url": "https://gobotany.nativeplanttrust.org/species/taraxacum/officinale/",
+      "observations": 293734,
+      "default_photo": {
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/23575133/medium.jpg",
+        "attribution": "(c) Paul Reeves, some rights reserved (CC BY-NC-SA), uploaded by Paul Reeves",
+        "license_code": "cc-by-nc-sa"
+      }
+    },
+    "chicory": {
+      "taxon_id": 52913,
+      "name": "Cichorium intybus",
+      "rank": "species",
+      "common_name": "chicory",
+      "iconic": "Plantae",
+      "inat_url": "https://www.inaturalist.org/taxa/52913",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Chicory",
+      "gobotany_url": "https://gobotany.nativeplanttrust.org/species/cichorium/intybus/",
+      "observations": 194453,
+      "default_photo": {
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/444383501/medium.jpeg",
+        "attribution": "(c) Ethan Beaver, some rights reserved (CC BY-NC), uploaded by Ethan Beaver",
+        "license_code": "cc-by-nc"
+      }
+    },
+    "wild-strawberry": {
+      "taxon_id": 77155,
+      "name": "Fragaria virginiana",
+      "rank": "species",
+      "common_name": "Virginia strawberry",
+      "iconic": "Plantae",
+      "inat_url": "https://www.inaturalist.org/taxa/77155",
+      "wikipedia_url": "http://en.wikipedia.org/wiki/Virginia_strawberry",
+      "gobotany_url": "https://gobotany.nativeplanttrust.org/species/fragaria/virginiana/",
+      "observations": 70603,
+      "default_photo": {
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/600014255/medium.jpg",
+        "attribution": "(c) Abby Hyde, some rights reserved (CC BY), uploaded by Abby Hyde",
+        "license_code": "cc-by"
+      }
+    },
+    "black-raspberry": {
+      "taxon_id": 125489,
+      "name": "Rubus occidentalis",
+      "rank": "species",
+      "common_name": "black raspberry",
+      "iconic": "Plantae",
+      "inat_url": "https://www.inaturalist.org/taxa/125489",
+      "wikipedia_url": "http://en.wikipedia.org/wiki/Rubus_occidentalis",
+      "gobotany_url": "https://gobotany.nativeplanttrust.org/species/rubus/occidentalis/",
+      "observations": 50832,
+      "default_photo": {
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/2156440/medium.jpg",
+        "attribution": "(c) Joshua Mayer, some rights reserved (CC BY-SA)",
+        "license_code": "cc-by-sa"
+      }
+    },
+    "common-blackberry": {
+      "taxon_id": 82110,
+      "name": "Rubus allegheniensis",
+      "rank": "species",
+      "common_name": "Allegheny blackberry",
+      "iconic": "Plantae",
+      "inat_url": "https://www.inaturalist.org/taxa/82110",
+      "wikipedia_url": "http://en.wikipedia.org/wiki/Rubus_allegheniensis",
+      "gobotany_url": "https://gobotany.nativeplanttrust.org/species/rubus/allegheniensis/",
+      "observations": 41466,
+      "default_photo": {
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/514262843/medium.jpg",
+        "attribution": "(c) Eileen D, some rights reserved (CC BY-NC), uploaded by Eileen D",
+        "license_code": "cc-by-nc"
+      }
+    },
+    "wood-sorrel": {
+      "taxon_id": 53183,
+      "name": "Oxalis stricta",
+      "rank": "species",
+      "common_name": "upright yellow woodsorrel",
+      "iconic": "Plantae",
+      "inat_url": "https://www.inaturalist.org/taxa/53183",
+      "wikipedia_url": "http://en.wikipedia.org/wiki/Oxalis_stricta",
+      "gobotany_url": "https://gobotany.nativeplanttrust.org/species/oxalis/stricta/",
+      "observations": 42279,
+      "default_photo": null
+    },
+    "mulberries": {
+      "taxon_id": 56091,
+      "name": "Morus",
+      "rank": "genus",
+      "common_name": "Mulberries",
+      "iconic": "Plantae",
+      "inat_url": "https://www.inaturalist.org/taxa/56091",
+      "wikipedia_url": "http://en.wikipedia.org/wiki/Morus_(plant)",
+      "gobotany_url": null,
+      "observations": 213826,
+      "default_photo": {
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/1911357/medium.jpg",
+        "attribution": "(c) Melissa McMasters, some rights reserved (CC BY)",
+        "license_code": "cc-by"
+      }
+    },
+    "highbush-blueberry": {
+      "taxon_id": 52740,
+      "name": "Vaccinium corymbosum",
+      "rank": "species",
+      "common_name": "Northern highbush blueberry",
+      "iconic": "Plantae",
+      "inat_url": "https://www.inaturalist.org/taxa/52740",
+      "wikipedia_url": "http://en.wikipedia.org/wiki/Vaccinium_corymbosum",
+      "gobotany_url": "https://gobotany.nativeplanttrust.org/species/vaccinium/corymbosum/",
+      "observations": 26351,
+      "default_photo": {
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/19093/medium.jpg",
+        "attribution": "(c) Annkatrin Rose, some rights reserved (CC BY-NC-SA)",
+        "license_code": "cc-by-nc-sa"
+      }
+    },
+    "serviceberry": {
+      "taxon_id": 49230,
+      "name": "Amelanchier",
+      "rank": "genus",
+      "common_name": "serviceberries",
+      "iconic": "Plantae",
+      "inat_url": "https://www.inaturalist.org/taxa/49230",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Amelanchier",
+      "gobotany_url": null,
+      "observations": 184597,
+      "default_photo": {
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/47463/medium.jpg",
+        "attribution": "(c) J Brew, some rights reserved (CC BY-NC-SA), uploaded by J Brew",
+        "license_code": "cc-by-nc-sa"
+      }
+    },
+    "black-walnut": {
+      "taxon_id": 54504,
+      "name": "Juglans nigra",
+      "rank": "species",
+      "common_name": "eastern black walnut",
+      "iconic": "Plantae",
+      "inat_url": "https://www.inaturalist.org/taxa/54504",
+      "wikipedia_url": "http://en.wikipedia.org/wiki/Juglans_nigra",
+      "gobotany_url": "https://gobotany.nativeplanttrust.org/species/juglans/nigra/",
+      "observations": 91238,
+      "default_photo": {
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/38351837/medium.jpg",
+        "attribution": "(c) George Afghan, some rights reserved (CC BY-NC), uploaded by George Afghan",
+        "license_code": "cc-by-nc"
+      }
+    },
+    "shagbark-hickory": {
+      "taxon_id": 54791,
+      "name": "Carya ovata",
+      "rank": "species",
+      "common_name": "shagbark hickory",
+      "iconic": "Plantae",
+      "inat_url": "https://www.inaturalist.org/taxa/54791",
+      "wikipedia_url": "http://en.wikipedia.org/wiki/Carya_ovata",
+      "gobotany_url": "https://gobotany.nativeplanttrust.org/species/carya/ovata/",
+      "observations": 44314,
+      "default_photo": {
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/203172055/medium.jpg",
+        "attribution": "(c) klalla, some rights reserved (CC BY-NC)",
+        "license_code": "cc-by-nc"
+      }
+    },
+    "apples": {
+      "taxon_id": 54500,
+      "name": "Malus",
+      "rank": "genus",
+      "common_name": "apples and crabapples",
+      "iconic": "Plantae",
+      "inat_url": "https://www.inaturalist.org/taxa/54500",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Malus",
+      "gobotany_url": null,
+      "observations": 246263,
+      "default_photo": {
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/14004/medium.jpg",
+        "attribution": "(c) Gerhard Singer, some rights reserved (CC BY-NC-SA)",
+        "license_code": "cc-by-nc-sa"
+      }
+    },
+    "wild-roses": {
+      "taxon_id": 53438,
+      "name": "Rosa",
+      "rank": "genus",
+      "common_name": "roses",
+      "iconic": "Plantae",
+      "inat_url": "https://www.inaturalist.org/taxa/53438",
+      "wikipedia_url": "http://en.wikipedia.org/wiki/Rose",
+      "gobotany_url": null,
+      "observations": 917493,
+      "default_photo": {
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/128386918/medium.jpeg",
+        "attribution": "(c) lamprisdimitris, some rights reserved (CC BY-NC)",
+        "license_code": "cc-by-nc"
+      }
+    },
+    "garlic-mustard": {
+      "taxon_id": 56061,
+      "name": "Alliaria petiolata",
+      "rank": "species",
+      "common_name": "garlic mustard",
+      "iconic": "Plantae",
+      "inat_url": "https://www.inaturalist.org/taxa/56061",
+      "wikipedia_url": "http://en.wikipedia.org/wiki/Alliaria_petiolata",
+      "gobotany_url": "https://gobotany.nativeplanttrust.org/species/alliaria/petiolata/",
+      "observations": 227799,
+      "default_photo": {
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/3542548/medium.jpg",
+        "attribution": "(c) 57Andrew, some rights reserved (CC BY-NC-ND)",
+        "license_code": "cc-by-nc-nd"
+      }
+    },
+    "violet": {
+      "taxon_id": 82816,
+      "name": "Viola sororia",
+      "rank": "species",
+      "common_name": "woolly blue violet",
+      "iconic": "Plantae",
+      "inat_url": "https://www.inaturalist.org/taxa/82816",
+      "wikipedia_url": "http://en.wikipedia.org/wiki/Viola_sororia",
+      "gobotany_url": "https://gobotany.nativeplanttrust.org/species/viola/sororia/",
+      "observations": 3486,
+      "default_photo": null
+    },
+    "chickweed": {
+      "taxon_id": 53298,
+      "name": "Stellaria media",
+      "rank": "species",
+      "common_name": "common chickweed",
+      "iconic": "Plantae",
+      "inat_url": "https://www.inaturalist.org/taxa/53298",
+      "wikipedia_url": "http://en.wikipedia.org/wiki/Stellaria_media",
+      "gobotany_url": "https://gobotany.nativeplanttrust.org/species/stellaria/media/",
+      "observations": 108492,
+      "default_photo": {
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/119633713/medium.jpeg",
+        "attribution": "(c) Douglas Goldman, some rights reserved (CC BY-SA), uploaded by Douglas Goldman",
+        "license_code": "cc-by-sa"
+      }
+    },
+    "purslane": {
+      "taxon_id": 58991,
+      "name": "Portulaca oleracea",
+      "rank": "species",
+      "common_name": "Common Purslane",
+      "iconic": "Plantae",
+      "inat_url": "https://www.inaturalist.org/taxa/58991",
+      "wikipedia_url": "http://en.wikipedia.org/wiki/Portulaca_oleracea",
+      "gobotany_url": "https://gobotany.nativeplanttrust.org/species/portulaca/oleracea/",
+      "observations": 81495,
+      "default_photo": {
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/157729445/medium.jpeg",
+        "attribution": "(c) Pierre Corbrion, some rights reserved (CC BY-NC-SA), uploaded by Pierre Corbrion",
+        "license_code": "cc-by-nc-sa"
+      }
+    },
+    "stinging-nettle": {
+      "taxon_id": 51884,
+      "name": "Urtica dioica",
+      "rank": "species",
+      "common_name": "great stinging nettle",
+      "iconic": "Plantae",
+      "inat_url": "https://www.inaturalist.org/taxa/51884",
+      "wikipedia_url": "http://en.wikipedia.org/wiki/Urtica_dioica",
+      "gobotany_url": "https://gobotany.nativeplanttrust.org/species/urtica/dioica/",
+      "observations": 168362,
+      "default_photo": null
+    },
+    "lambs-quarters": {
+      "taxon_id": 58127,
+      "name": "Chenopodium album",
+      "rank": "species",
+      "common_name": "Common Lambsquarters",
+      "iconic": "Plantae",
+      "inat_url": "https://www.inaturalist.org/taxa/58127",
+      "wikipedia_url": "http://en.wikipedia.org/wiki/Chenopodium_album",
+      "gobotany_url": "https://gobotany.nativeplanttrust.org/species/chenopodium/album/",
+      "observations": 91260,
+      "default_photo": {
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/390024258/medium.jpg",
+        "attribution": "(c) Lyudmila Ivanova, some rights reserved (CC BY-NC), uploaded by Lyudmila Ivanova",
+        "license_code": "cc-by-nc"
+      }
+    },
+    "staghorn-sumac": {
+      "taxon_id": 167829,
+      "name": "Rhus typhina",
+      "rank": "species",
+      "common_name": "staghorn sumac",
+      "iconic": "Plantae",
+      "inat_url": "https://www.inaturalist.org/taxa/167829",
+      "wikipedia_url": "http://en.wikipedia.org/wiki/Rhus_typhina",
+      "gobotany_url": null,
+      "observations": 95729,
+      "default_photo": {
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/41368056/medium.jpg",
+        "attribution": "(c) mkosiewski, some rights reserved (CC BY-NC), uploaded by mkosiewski",
+        "license_code": "cc-by-nc"
+      }
+    },
+    "fiddleheads": {
+      "taxon_id": 82574,
+      "name": "Matteuccia struthiopteris",
+      "rank": "species",
+      "common_name": "ostrich fern",
+      "iconic": "Plantae",
+      "inat_url": "https://www.inaturalist.org/taxa/82574",
+      "wikipedia_url": "http://en.wikipedia.org/wiki/Matteuccia",
+      "gobotany_url": "https://gobotany.nativeplanttrust.org/species/matteuccia/struthiopteris/",
+      "observations": 52196,
+      "default_photo": {
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/394351700/medium.jpeg",
+        "attribution": "(c) Tom Norton, some rights reserved (CC BY), uploaded by Tom Norton",
+        "license_code": "cc-by"
+      }
+    },
+    "ramps": {
+      "taxon_id": 55634,
+      "name": "Allium tricoccum",
+      "rank": "species",
+      "common_name": "wide leek",
+      "iconic": "Plantae",
+      "inat_url": "https://www.inaturalist.org/taxa/55634",
+      "wikipedia_url": "http://en.wikipedia.org/wiki/Allium_tricoccum",
+      "gobotany_url": "https://gobotany.nativeplanttrust.org/species/allium/tricoccum/",
+      "observations": 24060,
+      "default_photo": {
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/41677/medium.jpg",
+        "attribution": "(c) Dan Mullen, some rights reserved (CC BY-NC-ND)",
+        "license_code": "cc-by-nc-nd"
+      }
+    },
+    "wild-grape": {
+      "taxon_id": 119936,
+      "name": "Vitis riparia",
+      "rank": "species",
+      "common_name": "riverbank grape",
+      "iconic": "Plantae",
+      "inat_url": "https://www.inaturalist.org/taxa/119936",
+      "wikipedia_url": "http://en.wikipedia.org/wiki/Vitis_riparia",
+      "gobotany_url": "https://gobotany.nativeplanttrust.org/species/vitis/riparia/",
+      "observations": 50004,
+      "default_photo": {
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/9312463/medium.jpeg",
+        "attribution": "(c) Sara Rall, some rights reserved (CC BY-NC), uploaded by Sara Rall",
+        "license_code": "cc-by-nc"
+      }
+    },
+    "elderberry": {
+      "taxon_id": 84300,
+      "name": "Sambucus canadensis",
+      "rank": "species",
+      "common_name": "American black elderberry",
+      "iconic": "Plantae",
+      "inat_url": "https://www.inaturalist.org/taxa/84300",
+      "wikipedia_url": "http://en.wikipedia.org/wiki/Sambucus_canadensis",
+      "gobotany_url": null,
+      "observations": 84650,
+      "default_photo": {
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/104695913/medium.jpg",
+        "attribution": "(c) Rison Thumboor, some rights reserved (CC BY-SA)",
+        "license_code": "cc-by-sa"
+      }
+    },
+    "black-cherry": {
+      "taxon_id": 54834,
+      "name": "Prunus serotina",
+      "rank": "species",
+      "common_name": "black cherry",
+      "iconic": "Plantae",
+      "inat_url": "https://www.inaturalist.org/taxa/54834",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Prunus_serotina",
+      "gobotany_url": "https://gobotany.nativeplanttrust.org/species/prunus/serotina/",
+      "observations": 141179,
+      "default_photo": {
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/14006/medium.jpg",
+        "attribution": "(c) Danny Barron, some rights reserved (CC BY-NC-ND)",
+        "license_code": "cc-by-nc-nd"
+      }
+    },
+    "cattail": {
+      "taxon_id": 48685,
+      "name": "Typha latifolia",
+      "rank": "species",
+      "common_name": "broadleaf cattail",
+      "iconic": "Plantae",
+      "inat_url": "https://www.inaturalist.org/taxa/48685",
+      "wikipedia_url": "http://en.wikipedia.org/wiki/Typha_latifolia",
+      "gobotany_url": "https://gobotany.nativeplanttrust.org/species/typha/latifolia/",
+      "observations": 82803,
+      "default_photo": {
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/4280840/medium.jpeg",
+        "attribution": "(c) cgbb2004, some rights reserved (CC BY-NC), uploaded by cgbb2004",
+        "license_code": "cc-by-nc"
+      }
+    },
+    "wintergreen": {
+      "taxon_id": 62376,
+      "name": "Gaultheria procumbens",
+      "rank": "species",
+      "common_name": "Eastern Teaberry",
+      "iconic": "Plantae",
+      "inat_url": "https://www.inaturalist.org/taxa/62376",
+      "wikipedia_url": "http://en.wikipedia.org/wiki/Gaultheria_procumbens",
+      "gobotany_url": "https://gobotany.nativeplanttrust.org/species/gaultheria/procumbens/",
+      "observations": 45605,
+      "default_photo": {
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/17300/medium.jpg",
+        "attribution": "(c) arghman, some rights reserved (CC BY-NC-ND)",
+        "license_code": "cc-by-nc-nd"
+      }
+    },
+    "black-locust": {
+      "taxon_id": 56088,
+      "name": "Robinia pseudoacacia",
+      "rank": "species",
+      "common_name": "black locust",
+      "iconic": "Plantae",
+      "inat_url": "https://www.inaturalist.org/taxa/56088",
+      "wikipedia_url": "http://en.wikipedia.org/wiki/Robinia_pseudoacacia",
+      "gobotany_url": "https://gobotany.nativeplanttrust.org/species/robinia/pseudoacacia/",
+      "observations": 146116,
+      "default_photo": {
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/37431398/medium.jpeg",
+        "attribution": "(c) Eric Koberle, some rights reserved (CC BY-NC), uploaded by Eric Koberle",
+        "license_code": "cc-by-nc"
+      }
+    },
+    "common-milkweed": {
+      "taxon_id": 47911,
+      "name": "Asclepias syriaca",
+      "rank": "species",
+      "common_name": "common milkweed",
+      "iconic": "Plantae",
+      "inat_url": "https://www.inaturalist.org/taxa/47911",
+      "wikipedia_url": "http://en.wikipedia.org/wiki/Asclepias_syriaca",
+      "gobotany_url": "https://gobotany.nativeplanttrust.org/species/asclepias/syriaca/",
+      "observations": 202949,
+      "default_photo": {
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/99923276/medium.jpg",
+        "attribution": "(c) csozanne, some rights reserved (CC BY-NC)",
+        "license_code": "cc-by-nc"
+      }
+    },
+    "wild-carrot": {
+      "taxon_id": 76610,
+      "name": "Daucus carota",
+      "rank": "species",
+      "common_name": "wild carrot",
+      "iconic": "Plantae",
+      "inat_url": "https://www.inaturalist.org/taxa/76610",
+      "wikipedia_url": "http://en.wikipedia.org/wiki/Daucus_carota",
+      "gobotany_url": "https://gobotany.nativeplanttrust.org/species/daucus/carota/",
+      "observations": 225704,
+      "default_photo": null
+    },
+    "chicken-of-the-woods": {
+      "taxon_id": 48431,
+      "name": "Laetiporus",
+      "rank": "genus",
+      "common_name": "",
+      "iconic": "Fungi",
+      "inat_url": "https://www.inaturalist.org/taxa/48431",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Laetiporus",
+      "gobotany_url": null,
+      "observations": 165491,
+      "default_photo": {
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/151257149/medium.jpeg",
+        "attribution": "(c) Tom Norton, some rights reserved (CC BY), uploaded by Tom Norton",
+        "license_code": "cc-by"
+      }
+    },
+    "giant-puffball": {
+      "taxon_id": 57692,
+      "name": "Calvatia gigantea",
+      "rank": "species",
+      "common_name": "giant puffball",
+      "iconic": "Fungi",
+      "inat_url": "https://www.inaturalist.org/taxa/57692",
+      "wikipedia_url": "http://en.wikipedia.org/wiki/Calvatia_gigantea",
+      "gobotany_url": null,
+      "observations": 26736,
+      "default_photo": {
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/209263726/medium.jpg",
+        "attribution": "(c) Krys, some rights reserved (CC BY-NC), uploaded by Krys",
+        "license_code": "cc-by-nc"
+      }
+    },
+    "morels": {
+      "taxon_id": 56830,
+      "name": "Morchella",
+      "rank": "genus",
+      "common_name": "true morels",
+      "iconic": "Fungi",
+      "inat_url": "https://www.inaturalist.org/taxa/56830",
+      "wikipedia_url": "http://en.wikipedia.org/wiki/Morchella",
+      "gobotany_url": null,
+      "observations": 66315,
+      "default_photo": {
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/182237033/medium.jpeg",
+        "attribution": "(c) chickenofthewoods, some rights reserved (CC BY-NC)",
+        "license_code": "cc-by-nc"
+      }
+    },
+    "chanterelles": {
+      "taxon_id": 47348,
+      "name": "Cantharellus",
+      "rank": "genus",
+      "common_name": "chanterelles",
+      "iconic": "Fungi",
+      "inat_url": "https://www.inaturalist.org/taxa/47348",
+      "wikipedia_url": "http://en.wikipedia.org/wiki/Cantharellus",
+      "gobotany_url": null,
+      "observations": 139934,
+      "default_photo": {
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/24335585/medium.jpg",
+        "attribution": "(c) Christian Schwarz, some rights reserved (CC BY-NC), uploaded by Christian Schwarz",
+        "license_code": "cc-by-nc"
+      }
+    },
+    "cats-ear": {
+      "taxon_id": 53104,
+      "name": "Hypochaeris radicata",
+      "rank": "species",
+      "common_name": "Common Cat's-ear",
+      "iconic": "Plantae",
+      "inat_url": "https://www.inaturalist.org/taxa/53104",
+      "wikipedia_url": "http://en.wikipedia.org/wiki/Hypochaeris_radicata",
+      "gobotany_url": "https://gobotany.nativeplanttrust.org/species/hypochaeris/radicata/",
+      "observations": 87764,
+      "default_photo": null
+    },
+    "mock-strawberry": {
+      "taxon_id": 243824,
+      "name": "Potentilla indica",
+      "rank": "species",
+      "common_name": "mock strawberry",
+      "iconic": "Plantae",
+      "inat_url": "https://www.inaturalist.org/taxa/243824",
+      "wikipedia_url": "http://en.wikipedia.org/wiki/Mock_strawberry",
+      "gobotany_url": "https://gobotany.nativeplanttrust.org/species/potentilla/indica/",
+      "observations": 95107,
+      "default_photo": {
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/8835174/medium.jpg",
+        "attribution": "(c) Rob Curtis, some rights reserved (CC BY-NC-SA), uploaded by Rob Curtis",
+        "license_code": "cc-by-nc-sa"
+      }
+    },
+    "white-clover": {
+      "taxon_id": 55745,
+      "name": "Trifolium repens",
+      "rank": "species",
+      "common_name": "white clover",
+      "iconic": "Plantae",
+      "inat_url": "https://www.inaturalist.org/taxa/55745",
+      "wikipedia_url": "http://en.wikipedia.org/wiki/Trifolium_repens",
+      "gobotany_url": "https://gobotany.nativeplanttrust.org/species/trifolium/repens/",
+      "observations": 268891,
+      "default_photo": {
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/687662617/medium.jpg",
+        "attribution": "(c) Gennadiy Okatov, some rights reserved (CC BY-NC), uploaded by Gennadiy Okatov",
+        "license_code": "cc-by-nc"
+      }
+    },
+    "pokeweed": {
+      "taxon_id": 48599,
+      "name": "Phytolacca americana",
+      "rank": "species",
+      "common_name": "American pokeweed",
+      "iconic": "Plantae",
+      "inat_url": "https://www.inaturalist.org/taxa/48599",
+      "wikipedia_url": "http://en.wikipedia.org/wiki/Phytolacca_americana",
+      "gobotany_url": "https://gobotany.nativeplanttrust.org/species/phytolacca/americana/",
+      "observations": 195062,
+      "default_photo": {
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/164206478/medium.jpeg",
+        "attribution": "(c) Craig K. Hunt, some rights reserved (CC BY-NC), uploaded by Craig K. Hunt",
+        "license_code": "cc-by-nc"
+      }
+    },
+    "common-buckthorn": {
+      "taxon_id": 54811,
+      "name": "Rhamnus cathartica",
+      "rank": "species",
+      "common_name": "common buckthorn",
+      "iconic": "Plantae",
+      "inat_url": "https://www.inaturalist.org/taxa/54811",
+      "wikipedia_url": "http://en.wikipedia.org/wiki/Rhamnus_cathartica",
+      "gobotany_url": "https://gobotany.nativeplanttrust.org/species/rhamnus/cathartica/",
+      "observations": 89699,
+      "default_photo": {
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/341888418/medium.jpg",
+        "attribution": "(c) Robert Flogaus-Faust, some rights reserved (CC BY)",
+        "license_code": "cc-by"
+      }
+    },
+    "horse-chestnut": {
+      "taxon_id": 84298,
+      "name": "Aesculus hippocastanum",
+      "rank": "species",
+      "common_name": "horse-chestnut",
+      "iconic": "Plantae",
+      "inat_url": "https://www.inaturalist.org/taxa/84298",
+      "wikipedia_url": "http://en.wikipedia.org/wiki/Aesculus_hippocastanum",
+      "gobotany_url": "https://gobotany.nativeplanttrust.org/species/aesculus/hippocastanum/",
+      "observations": 79480,
+      "default_photo": null
+    },
+    "bittersweet-nightshade": {
+      "taxon_id": 55620,
+      "name": "Solanum dulcamara",
+      "rank": "species",
+      "common_name": "bittersweet nightshade",
+      "iconic": "Plantae",
+      "inat_url": "https://www.inaturalist.org/taxa/55620",
+      "wikipedia_url": "http://en.wikipedia.org/wiki/Solanum_dulcamara",
+      "gobotany_url": "https://gobotany.nativeplanttrust.org/species/solanum/dulcamara/",
+      "observations": 139140,
+      "default_photo": {
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/773458252/medium.jpg",
+        "attribution": "(c) orika_taniguchi, some rights reserved (CC BY-NC), uploaded by orika_taniguchi",
+        "license_code": "cc-by-nc"
+      }
+    },
+    "asiatic-bittersweet": {
+      "taxon_id": 64540,
+      "name": "Celastrus orbiculatus",
+      "rank": "species",
+      "common_name": "Asian bittersweet",
+      "iconic": "Plantae",
+      "inat_url": "https://www.inaturalist.org/taxa/64540",
+      "wikipedia_url": "http://en.wikipedia.org/wiki/Celastrus_orbiculatus",
+      "gobotany_url": "https://gobotany.nativeplanttrust.org/species/celastrus/orbiculatus/",
+      "observations": 78007,
+      "default_photo": {
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/59337841/medium.jpg",
+        "attribution": "(c) Jeff Skrentny, some rights reserved (CC BY-NC), uploaded by Jeff Skrentny",
+        "license_code": "cc-by-nc"
+      }
+    },
+    "lesser-celandine": {
+      "taxon_id": 204321,
+      "name": "Ficaria verna",
+      "rank": "species",
+      "common_name": "lesser celandine",
+      "iconic": "Plantae",
+      "inat_url": "https://www.inaturalist.org/taxa/204321",
+      "wikipedia_url": "http://en.wikipedia.org/wiki/Ficaria_verna",
+      "gobotany_url": "https://gobotany.nativeplanttrust.org/species/ficaria/verna/",
+      "observations": 183254,
+      "default_photo": {
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/7034063/medium.jpg",
+        "attribution": "(c) Bernard Picton, some rights reserved (CC BY), uploaded by Bernard Picton",
+        "license_code": "cc-by"
+      }
+    },
+    "scarlet-pimpernel": {
+      "taxon_id": 791928,
+      "name": "Lysimachia arvensis",
+      "rank": "species",
+      "common_name": "scarlet pimpernel",
+      "iconic": "Plantae",
+      "inat_url": "https://www.inaturalist.org/taxa/791928",
+      "wikipedia_url": "http://en.wikipedia.org/wiki/Anagallis_arvensis",
+      "gobotany_url": "https://gobotany.nativeplanttrust.org/species/lysimachia/arvensis/",
+      "observations": 92190,
+      "default_photo": {
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/223278664/medium.jpg",
+        "attribution": "(c) Douglas Goldman, some rights reserved (CC BY-SA), uploaded by Douglas Goldman",
+        "license_code": "cc-by-sa"
+      }
+    },
+    "spotted-spurge": {
+      "taxon_id": 58893,
+      "name": "Euphorbia maculata",
+      "rank": "species",
+      "common_name": "Spotted spurge",
+      "iconic": "Plantae",
+      "inat_url": "https://www.inaturalist.org/taxa/58893",
+      "wikipedia_url": "http://en.wikipedia.org/wiki/Euphorbia_maculata",
+      "gobotany_url": "https://gobotany.nativeplanttrust.org/species/euphorbia/maculata/",
+      "observations": 45750,
+      "default_photo": {
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/352752726/medium.jpg",
+        "attribution": "(c) Douglas Goldman, some rights reserved (CC BY-SA), uploaded by Douglas Goldman",
+        "license_code": "cc-by-sa"
+      }
+    },
+    "wood-nettle": {
+      "taxon_id": 119802,
+      "name": "Laportea canadensis",
+      "rank": "species",
+      "common_name": "wood nettle",
+      "iconic": "Plantae",
+      "inat_url": "https://www.inaturalist.org/taxa/119802",
+      "wikipedia_url": "http://en.wikipedia.org/wiki/Laportea_canadensis",
+      "gobotany_url": "https://gobotany.nativeplanttrust.org/species/laportea/canadensis/",
+      "observations": 31144,
+      "default_photo": {
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/98553/medium.jpg",
+        "attribution": "(c) Jason Hollinger, some rights reserved (CC BY)",
+        "license_code": "cc-by"
+      }
+    },
+    "purple-dead-nettle": {
+      "taxon_id": 55851,
+      "name": "Lamium purpureum",
+      "rank": "species",
+      "common_name": "red deadnettle",
+      "iconic": "Plantae",
+      "inat_url": "https://www.inaturalist.org/taxa/55851",
+      "wikipedia_url": "http://en.wikipedia.org/wiki/Lamium_purpureum",
+      "gobotany_url": "https://gobotany.nativeplanttrust.org/species/lamium/purpureum/",
+      "observations": 171013,
+      "default_photo": {
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/371086451/medium.jpg",
+        "attribution": "(c) Katrina Winthrop, some rights reserved (CC BY-NC), uploaded by Katrina Winthrop",
+        "license_code": "cc-by-nc"
+      }
+    },
+    "eastern-black-nightshade": {
+      "taxon_id": 1038940,
+      "name": "Solanum emulans",
+      "rank": "species",
+      "common_name": "eastern black nightshade",
+      "iconic": "Plantae",
+      "inat_url": "https://www.inaturalist.org/taxa/1038940",
+      "wikipedia_url": null,
+      "gobotany_url": null,
+      "observations": 23784,
+      "default_photo": {
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/416206127/medium.jpeg",
+        "attribution": "(c) Michael J. Papay, some rights reserved (CC BY), uploaded by Michael J. Papay",
+        "license_code": "cc-by"
+      }
+    },
+    "poison-sumac": {
+      "taxon_id": 54767,
+      "name": "Toxicodendron vernix",
+      "rank": "species",
+      "common_name": "poison sumac",
+      "iconic": "Plantae",
+      "inat_url": "https://www.inaturalist.org/taxa/54767",
+      "wikipedia_url": "http://en.wikipedia.org/wiki/Toxicodendron_vernix",
+      "gobotany_url": "https://gobotany.nativeplanttrust.org/species/toxicodendron/vernix/",
+      "observations": 6210,
+      "default_photo": {
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/81166588/medium.jpg",
+        "attribution": "(c) Douglas Goldman, some rights reserved (CC BY-SA), uploaded by Douglas Goldman",
+        "license_code": "cc-by-sa"
+      }
+    },
+    "tree-of-heaven": {
+      "taxon_id": 57278,
+      "name": "Ailanthus altissima",
+      "rank": "species",
+      "common_name": "tree-of-heaven",
+      "iconic": "Plantae",
+      "inat_url": "https://www.inaturalist.org/taxa/57278",
+      "wikipedia_url": "http://en.wikipedia.org/wiki/Ailanthus_altissima",
+      "gobotany_url": "https://gobotany.nativeplanttrust.org/species/ailanthus/altissima/",
+      "observations": 139723,
+      "default_photo": {
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/148499118/medium.jpeg",
+        "attribution": "(c) Miguel Afonso, some rights reserved (CC BY-NC), uploaded by Miguel Afonso",
+        "license_code": "cc-by-nc"
+      }
+    },
+    "bracken-fern": {
+      "taxon_id": 52681,
+      "name": "Pteridium aquilinum",
+      "rank": "species",
+      "common_name": "common bracken",
+      "iconic": "Plantae",
+      "inat_url": "https://www.inaturalist.org/taxa/52681",
+      "wikipedia_url": "http://en.wikipedia.org/wiki/Pteridium_aquilinum",
+      "gobotany_url": "https://gobotany.nativeplanttrust.org/species/pteridium/aquilinum/",
+      "observations": 191267,
+      "default_photo": {
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/64559686/medium.jpg",
+        "attribution": "(c) c michael hogan, some rights reserved (CC BY-NC-SA), uploaded by c michael hogan",
+        "license_code": "cc-by-nc-sa"
+      }
+    },
+    "cinnamon-fern": {
+      "taxon_id": 204165,
+      "name": "Osmundastrum cinnamomeum",
+      "rank": "species",
+      "common_name": "cinnamon fern",
+      "iconic": "Plantae",
+      "inat_url": "https://www.inaturalist.org/taxa/204165",
+      "wikipedia_url": "http://en.wikipedia.org/wiki/Osmundastrum",
+      "gobotany_url": "https://gobotany.nativeplanttrust.org/species/osmundastrum/cinnamomeum/",
+      "observations": 60954,
+      "default_photo": null
+    },
+    "lily-of-the-valley": {
+      "taxon_id": 48206,
+      "name": "Convallaria majalis",
+      "rank": "species",
+      "common_name": "European lily of the valley",
+      "iconic": "Plantae",
+      "inat_url": "https://www.inaturalist.org/taxa/48206",
+      "wikipedia_url": "http://en.wikipedia.org/wiki/Lily_of_the_valley",
+      "gobotany_url": "https://gobotany.nativeplanttrust.org/species/convallaria/majalis/",
+      "observations": 79532,
+      "default_photo": {
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/129833718/medium.jpeg",
+        "attribution": "(c) prellinchen, some rights reserved (CC BY-NC)",
+        "license_code": "cc-by-nc"
+      }
+    },
+    "false-hellebore": {
+      "taxon_id": 79484,
+      "name": "Veratrum viride",
+      "rank": "species",
+      "common_name": "green false hellebore",
+      "iconic": "Plantae",
+      "inat_url": "https://www.inaturalist.org/taxa/79484",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Veratrum_viride",
+      "gobotany_url": "https://gobotany.nativeplanttrust.org/species/veratrum/viride/",
+      "observations": 31299,
+      "default_photo": {
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/491949/medium.JPG",
+        "attribution": "(c) 101595408250610106310, some rights reserved (CC BY), uploaded by 101595408250610106310",
+        "license_code": "cc-by"
+      }
+    },
+    "canada-moonseed": {
+      "taxon_id": 130900,
+      "name": "Menispermum canadense",
+      "rank": "species",
+      "common_name": "moonseed",
+      "iconic": "Plantae",
+      "inat_url": "https://www.inaturalist.org/taxa/130900",
+      "wikipedia_url": "http://en.wikipedia.org/wiki/Menispermum_canadense",
+      "gobotany_url": "https://gobotany.nativeplanttrust.org/species/menispermum/canadense/",
+      "observations": 17854,
+      "default_photo": {
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/202091324/medium.jpeg",
+        "attribution": "(c) Caleb Wardlaw, some rights reserved (CC BY-NC), uploaded by Caleb Wardlaw",
+        "license_code": "cc-by-nc"
+      }
+    },
+    "virginia-creeper": {
+      "taxon_id": 50278,
+      "name": "Parthenocissus quinquefolia",
+      "rank": "species",
+      "common_name": "Virginia creeper",
+      "iconic": "Plantae",
+      "inat_url": "https://www.inaturalist.org/taxa/50278",
+      "wikipedia_url": "http://en.wikipedia.org/wiki/Parthenocissus_quinquefolia",
+      "gobotany_url": "https://gobotany.nativeplanttrust.org/species/parthenocissus/quinquefolia/",
+      "observations": 170201,
+      "default_photo": {
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/428768/medium.jpg",
+        "attribution": "(c) Suzanne Cadwell, some rights reserved (CC BY-NC)",
+        "license_code": "cc-by-nc"
+      }
+    },
+    "porcelain-berry": {
+      "taxon_id": 204237,
+      "name": "Ampelopsis glandulosa",
+      "rank": "species",
+      "common_name": "Porcelain Berry",
+      "iconic": "Plantae",
+      "inat_url": "https://www.inaturalist.org/taxa/204237",
+      "wikipedia_url": "http://en.wikipedia.org/wiki/Ampelopsis_glandulosa",
+      "gobotany_url": "https://gobotany.nativeplanttrust.org/species/ampelopsis/glandulosa/",
+      "observations": 53573,
+      "default_photo": {
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/24684047/medium.jpg",
+        "attribution": "(c) Judy Gallagher, some rights reserved (CC BY-SA), uploaded by Judy Gallagher",
+        "license_code": "cc-by-sa"
+      }
+    },
+    "water-hemlock": {
+      "taxon_id": 60125,
+      "name": "Cicuta maculata",
+      "rank": "species",
+      "common_name": "water hemlock",
+      "iconic": "Plantae",
+      "inat_url": "https://www.inaturalist.org/taxa/60125",
+      "wikipedia_url": "http://en.wikipedia.org/wiki/Cicuta_maculata",
+      "gobotany_url": "https://gobotany.nativeplanttrust.org/species/cicuta/maculata/",
+      "observations": 21099,
+      "default_photo": {
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/9123291/medium.jpg",
+        "attribution": "(c) gh17, some rights reserved (CC BY-NC), uploaded by gh17",
+        "license_code": "cc-by-nc"
+      }
+    },
+    "red-elderberry": {
+      "taxon_id": 57824,
+      "name": "Sambucus racemosa",
+      "rank": "species",
+      "common_name": "red-berried elder",
+      "iconic": "Plantae",
+      "inat_url": "https://www.inaturalist.org/taxa/57824",
+      "wikipedia_url": "http://en.wikipedia.org/wiki/Sambucus_racemosa",
+      "gobotany_url": "https://gobotany.nativeplanttrust.org/species/sambucus/racemosa/",
+      "observations": 116917,
+      "default_photo": {
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/23366234/medium.jpg",
+        "attribution": "no rights reserved, uploaded by neotrigonia",
+        "license_code": "cc0"
+      }
+    },
+    "blue-flag-iris": {
+      "taxon_id": 48726,
+      "name": "Iris versicolor",
+      "rank": "species",
+      "common_name": "northern blue flag",
+      "iconic": "Plantae",
+      "inat_url": "https://www.inaturalist.org/taxa/48726",
+      "wikipedia_url": "http://en.wikipedia.org/wiki/Iris_versicolor",
+      "gobotany_url": "https://gobotany.nativeplanttrust.org/species/iris/versicolor/",
+      "observations": 29643,
+      "default_photo": null
+    },
+    "partridgeberry": {
+      "taxon_id": 83799,
+      "name": "Mitchella repens",
+      "rank": "species",
+      "common_name": "partridgeberry",
+      "iconic": "Plantae",
+      "inat_url": "https://www.inaturalist.org/taxa/83799",
+      "wikipedia_url": "http://en.wikipedia.org/wiki/Mitchella_repens",
+      "gobotany_url": "https://gobotany.nativeplanttrust.org/species/mitchella/repens/",
+      "observations": 84783,
+      "default_photo": {
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/40064/medium.jpg",
+        "attribution": "(c) Patrick Coin, some rights reserved (CC BY-NC-SA)",
+        "license_code": "cc-by-nc-sa"
+      }
+    },
+    "wisteria": {
+      "taxon_id": 51267,
+      "name": "Wisteria",
+      "rank": "genus",
+      "common_name": "wisterias",
+      "iconic": "Plantae",
+      "inat_url": "https://www.inaturalist.org/taxa/51267",
+      "wikipedia_url": "http://en.wikipedia.org/wiki/Wisteria",
+      "gobotany_url": null,
+      "observations": 59302,
+      "default_photo": {
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/74404068/medium.jpg",
+        "attribution": "(c) Karen, some rights reserved (CC BY)",
+        "license_code": "cc-by"
+      }
+    },
+    "dogbane": {
+      "taxon_id": 58795,
+      "name": "Apocynum cannabinum",
+      "rank": "species",
+      "common_name": "hemp dogbane",
+      "iconic": "Plantae",
+      "inat_url": "https://www.inaturalist.org/taxa/58795",
+      "wikipedia_url": "http://en.wikipedia.org/wiki/Apocynum_cannabinum",
+      "gobotany_url": "https://gobotany.nativeplanttrust.org/species/apocynum/cannabinum/",
+      "observations": 72597,
+      "default_photo": null
+    },
+    "fools-parsley": {
+      "taxon_id": 158043,
+      "name": "Aethusa cynapium",
+      "rank": "species",
+      "common_name": "Fool's parsley",
+      "iconic": "Plantae",
+      "inat_url": "https://www.inaturalist.org/taxa/158043",
+      "wikipedia_url": "http://en.wikipedia.org/wiki/Aethusa_cynapium",
+      "gobotany_url": "https://gobotany.nativeplanttrust.org/species/aethusa/cynapium/",
+      "observations": 4413,
+      "default_photo": {
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/426141944/medium.jpg",
+        "attribution": "(c) Gilles San Martin, some rights reserved (CC BY-SA), uploaded by Gilles San Martin",
+        "license_code": "cc-by-sa"
+      }
+    },
+    "boston-ivy": {
+      "taxon_id": 166162,
+      "name": "Parthenocissus tricuspidata",
+      "rank": "species",
+      "common_name": "Japanese creeper",
+      "iconic": "Plantae",
+      "inat_url": "https://www.inaturalist.org/taxa/166162",
+      "wikipedia_url": "http://en.wikipedia.org/wiki/Parthenocissus_tricuspidata",
+      "gobotany_url": "https://gobotany.nativeplanttrust.org/species/parthenocissus/tricuspidata/",
+      "observations": 21047,
+      "default_photo": {
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/27506811/medium.jpg",
+        "attribution": "(c) Susan J. Hewitt, some rights reserved (CC BY-NC), uploaded by Susan J. Hewitt",
+        "license_code": "cc-by-nc"
+      }
+    },
+    "poison-hemlock": {
+      "taxon_id": 52998,
+      "name": "Conium maculatum",
+      "rank": "species",
+      "common_name": "poison hemlock",
+      "iconic": "Plantae",
+      "inat_url": "https://www.inaturalist.org/taxa/52998",
+      "wikipedia_url": "http://en.wikipedia.org/wiki/Conium_maculatum",
+      "gobotany_url": "https://gobotany.nativeplanttrust.org/species/conium/maculatum/",
+      "observations": 69904,
+      "default_photo": {
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/18903781/medium.jpg",
+        "attribution": "(c) Kate Bullock, some rights reserved (CC BY-NC), uploaded by Kate Bullock",
+        "license_code": "cc-by-nc"
+      }
+    },
+    "jack-o-lantern": {
+      "taxon_id": 126831,
+      "name": "Omphalotus illudens",
+      "rank": "species",
+      "common_name": "Eastern American jack-o'-lantern",
+      "iconic": "Fungi",
+      "inat_url": "https://www.inaturalist.org/taxa/126831",
+      "wikipedia_url": "http://en.wikipedia.org/wiki/Omphalotus_illudens",
+      "gobotany_url": null,
+      "observations": 27307,
+      "default_photo": {
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/64193/medium.jpg",
+        "attribution": "(c) Jason Hollinger, some rights reserved (CC BY)",
+        "license_code": "cc-by"
+      }
+    },
+    "destroying-angel": {
+      "taxon_id": 125390,
+      "name": "Amanita bisporigera",
+      "rank": "species",
+      "common_name": "Eastern North American Destroying Angel",
+      "iconic": "Fungi",
+      "inat_url": "https://www.inaturalist.org/taxa/125390",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Amanita_bisporigera",
+      "gobotany_url": null,
+      "observations": 19507,
+      "default_photo": {
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/158303/medium.jpg",
+        "attribution": "(c) Kathie Hodge, some rights reserved (CC BY-NC-SA)",
+        "license_code": "cc-by-nc-sa"
+      }
+    },
+    "death-cap": {
+      "taxon_id": 52135,
+      "name": "Amanita phalloides",
+      "rank": "species",
+      "common_name": "Deathcap",
+      "iconic": "Fungi",
+      "inat_url": "https://www.inaturalist.org/taxa/52135",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Amanita_phalloides",
+      "gobotany_url": null,
+      "observations": 15051,
+      "default_photo": {
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/111266235/medium.jpg",
+        "attribution": "(c) Federico Calledda, some rights reserved (CC BY-NC), uploaded by Federico Calledda",
+        "license_code": "cc-by-nc"
+      }
+    },
+    "common-earthball": {
+      "taxon_id": 55927,
+      "name": "Scleroderma citrinum",
+      "rank": "species",
+      "common_name": "common earthball",
+      "iconic": "Fungi",
+      "inat_url": "https://www.inaturalist.org/taxa/55927",
+      "wikipedia_url": "http://en.wikipedia.org/wiki/Scleroderma_citrinum",
+      "gobotany_url": null,
+      "observations": 44241,
+      "default_photo": {
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/1334660/medium.JPG",
+        "attribution": "(c) Jason M Crockwell, some rights reserved (CC BY-NC-ND), uploaded by Jason M Crockwell",
+        "license_code": "cc-by-nc-nd"
+      }
+    },
+    "false-morel": {
+      "taxon_id": 85120,
+      "name": "Gyromitra esculenta",
+      "rank": "species",
+      "common_name": "False Morel",
+      "iconic": "Fungi",
+      "inat_url": "https://www.inaturalist.org/taxa/85120",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Gyromitra_esculenta",
+      "gobotany_url": null,
+      "observations": 10345,
+      "default_photo": {
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/1865611/medium.jpg",
+        "attribution": "(c) Kari Pihlaviita, some rights reserved (CC BY-NC)",
+        "license_code": "cc-by-nc"
+      }
+    },
+    "early-false-morel": {
+      "taxon_id": 126131,
+      "name": "Verpa bohemica",
+      "rank": "species",
+      "common_name": "wrinkled thimble morel",
+      "iconic": "Fungi",
+      "inat_url": "https://www.inaturalist.org/taxa/126131",
+      "wikipedia_url": "http://en.wikipedia.org/wiki/Verpa_bohemica",
+      "gobotany_url": null,
+      "observations": 4629,
+      "default_photo": {
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/283546985/medium.jpg",
+        "attribution": "(c) Taye Bright, some rights reserved (CC BY-NC), uploaded by Taye Bright",
+        "license_code": "cc-by-nc"
+      }
+    },
+    "false-chanterelle": {
+      "taxon_id": 63538,
+      "name": "Hygrophoropsis aurantiaca",
+      "rank": "species",
+      "common_name": "False Chanterelle",
+      "iconic": "Fungi",
+      "inat_url": "https://www.inaturalist.org/taxa/63538",
+      "wikipedia_url": "http://en.wikipedia.org/wiki/Hygrophoropsis_aurantiaca",
+      "gobotany_url": null,
+      "observations": 29224,
+      "default_photo": {
+        "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/237942491/medium.jpeg",
+        "attribution": "(c) Matthieu Morin, some rights reserved (CC BY-NC), uploaded by Matthieu Morin",
+        "license_code": "cc-by-nc"
+      }
+    }
+  }
+}

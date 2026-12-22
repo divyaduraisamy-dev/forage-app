@@ -1,0 +1,26 @@
+# Python and uv
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+.venv
+.pytest_cache/
+
+# Secrets: none are needed today, but never commit them
+.streamlit/secrets.toml
+.env
+.env.*
+
+# Your progress and the local caches (private to this computer)
+data/progress.db
+data/cache.db
+*.db-journal
+
+# Falling Fruit download and the spots table built from it (kept local; CC BY-NC-SA)
+data/fallingfruit/
+
+# OS / editor
+.DS_Store
+.claude/settings.local.json

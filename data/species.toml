@@ -1,0 +1,1816 @@
+# Forage app: the species list
+# -----------------------------------------------------------------------------
+# Written for this app in plain language. Nothing here is copied from a book or
+# website. It is a study aid, not a field guide: every fact should be checked
+# against the "check it yourself" links and, before eating anything, a local
+# expert in person.
+#
+# Two kinds of entries:
+#
+#   role = "edible"     a forageable you learn in the daily lessons (in this order)
+#   role = "lookalike"  a plant or mushroom you must not confuse with an edible
+#
+# Fields for edibles:
+#   id, name, scientific, rank ("species" or "genus", as iNaturalist uses it),
+#   kind ("plant" or "mushroom"), risk ("beginner", "take-care", "experts-only"),
+#   season (words), months (numbers 1-12, for "in season now"), parts (what is
+#   eaten), habitat, features (how to recognize it), safety (before you eat),
+#   harvest (how to pick kindly), also_called (optional)
+#   [[species.lookalikes]]  id (another entry), sign (the clue that points to the
+#                           lookalike), tell_apart (how to tell them apart)
+#
+# Fields for lookalikes:
+#   danger ("deadly", "toxic", "irritant", "avoid", "harmless"), harm, features,
+#   habitat
+#
+# Scientific names must match iNaturalist exactly. After any change, run:
+#   uv run python scripts/verify_species.py
+# -----------------------------------------------------------------------------
+
+
+# =============================================================================
+# EDIBLE PLANTS: beginner-friendly
+# =============================================================================
+
+[[species]]
+id = "dandelion"
+name = "Common dandelion"
+scientific = "Taraxacum officinale"
+rank = "species"
+kind = "plant"
+role = "edible"
+risk = "beginner"
+season = "Leaves in early spring, before flowering; flowers in spring; roots in fall and early spring"
+months = [3, 4, 5, 9, 10, 11]
+parts = "Young leaves, flower petals, roots (roasted)"
+habitat = "Lawns, fields, roadsides and gardens almost everywhere"
+features = [
+  "A flat rosette of hairless leaves with deep, backward-pointing teeth",
+  "One yellow flower head on each hollow, leafless stalk",
+  "White milky sap in the stalks and leaves",
+  "A round, fluffy seed head (the “blowball”)",
+]
+safety = [
+  "Leaves turn bitter once the plant flowers; young leaves are mildest.",
+  "Skip lawns and parks that may be sprayed with weed killer, and roadsides with traffic.",
+  "People allergic to ragweed or other daisy-family plants may react.",
+]
+harvest = "Very common: pick freely where picking is allowed."
+
+  [[species.lookalikes]]
+  id = "cats-ear"
+  sign = "Hairy leaves, and thin wiry stalks that branch and carry several flower heads"
+  tell_apart = "Cat's-ear leaves are covered in coarse hairs, and its thin, solid stalks branch and hold more than one flower. Dandelion leaves are hairless, and each hollow stalk carries a single flower."
+
+  [[species.lookalikes]]
+  id = "chicory"
+  sign = "Tall, stiff, branching stems with sky-blue flowers"
+  tell_apart = "Before it flowers, a chicory rosette looks a lot like dandelion. In summer chicory sends up tall, tough, branching stems with blue flowers; dandelion never does. Both are edible."
+
+
+[[species]]
+id = "chicory"
+name = "Chicory"
+also_called = "blue sailors"
+scientific = "Cichorium intybus"
+rank = "species"
+kind = "plant"
+role = "edible"
+risk = "beginner"
+season = "Leaves in spring and fall; flowers in summer; roots in fall and early spring"
+months = [4, 5, 6, 7, 8, 9, 10]
+parts = "Young leaves, flowers, roots (roasted as a coffee substitute)"
+habitat = "Roadsides, vacant lots and dry, sunny fields"
+features = [
+  "Sky-blue flowers whose petals have square, finely toothed tips",
+  "Stiff, nearly leafless stems that branch like bare twigs",
+  "A rosette of toothed leaves that looks like dandelion",
+  "White milky sap",
+]
+safety = [
+  "Very bitter: young leaves in cool weather are the least bitter.",
+  "Roadside plants can carry road salt and exhaust residue; pick well away from traffic.",
+  "People allergic to ragweed or other daisy-family plants may react.",
+]
+harvest = "Common: pick freely where picking is allowed."
+
+  [[species.lookalikes]]
+  id = "dandelion"
+  sign = "Hairless leaves, and a single yellow flower on each hollow stalk"
+  tell_apart = "Dandelion never grows tall branching stems; it keeps its flowers on single hollow stalks from the rosette. Both plants are edible, so this mix-up is harmless."
+
+
+[[species]]
+id = "wild-strawberry"
+name = "Wild strawberry"
+also_called = "Virginia strawberry"
+scientific = "Fragaria virginiana"
+rank = "species"
+kind = "plant"
+role = "edible"
+risk = "beginner"
+season = "Berries in June"
+months = [6]
+parts = "Ripe berries; leaves for tea"
+habitat = "Sunny fields, meadows, roadsides and forest edges"
+features = [
+  "Three toothed leaflets on a hairy stalk",
+  "White flowers with five round petals and a yellow center",
+  "Small red berries with seeds set into tiny pits on the surface",
+  "Spreads across the ground by runners",
+]
+safety = [
+  "Few risks once you are sure of the ID; pick away from sprayed lawns and busy roads.",
+]
+harvest = "Berries are small and few: leave some for wildlife."
+
+  [[species.lookalikes]]
+  id = "mock-strawberry"
+  sign = "Yellow flowers, and a round, bland berry that faces upward"
+  tell_apart = "Mock strawberry has yellow flowers (wild strawberry's are white). Its berries sit upright with seeds on tiny bumps and taste of almost nothing. Not dangerous, just disappointing."
+
+
+[[species]]
+id = "black-raspberry"
+name = "Black raspberry"
+also_called = "blackcap"
+scientific = "Rubus occidentalis"
+rank = "species"
+kind = "plant"
+role = "edible"
+risk = "beginner"
+season = "Berries from late June into July"
+months = [6, 7]
+parts = "Ripe berries"
+habitat = "Forest edges, hedgerows, clearings and old fields"
+features = [
+  "Arching canes with a whitish coating that rubs off, and hooked prickles",
+  "Leaves of 3 (sometimes 5) toothed leaflets, silvery-white underneath",
+  "Berries made of many tiny beads that turn red, then purple-black",
+  "Ripe berries pull off as a hollow cap, leaving the core on the plant",
+]
+safety = [
+  "No raspberry or blackberry is poisonous; the real risk is mixing up another plant's berries.",
+]
+harvest = "Wear long sleeves for the prickles, and watch for poison ivy in the same hedgerows."
+
+  [[species.lookalikes]]
+  id = "common-blackberry"
+  sign = "The berry keeps its white core inside when you pick it"
+  tell_apart = "Blackberries ripen later (late July to August), their canes have no white coating, and the core comes off inside the berry. Also edible."
+
+  [[species.lookalikes]]
+  id = "pokeweed"
+  sign = "Smooth, shiny single berries in long hanging chains on a magenta stem"
+  tell_apart = "Pokeweed berries are single, smooth and glossy, hanging in long clusters from a thick, smooth, magenta stem with no prickles. Raspberries are bumpy clusters of tiny beads on prickly canes."
+
+
+[[species]]
+id = "common-blackberry"
+name = "Common blackberry"
+scientific = "Rubus allegheniensis"
+rank = "species"
+kind = "plant"
+role = "edible"
+risk = "beginner"
+season = "Berries from late July to August"
+months = [7, 8]
+parts = "Ripe berries"
+habitat = "Old fields, clearings, forest edges and hedgerows"
+features = [
+  "Tall, ridged canes armed with stout prickles",
+  "Leaves of 3 to 5 toothed leaflets",
+  "Clusters of white, five-petaled flowers in late spring",
+  "Glossy black berries that keep their white core when picked",
+]
+safety = [
+  "No raspberry or blackberry is poisonous; the real risk is mixing up another plant's berries.",
+]
+harvest = "Wear long sleeves, check for ticks afterward, and watch for poison ivy in thickets."
+
+  [[species.lookalikes]]
+  id = "black-raspberry"
+  sign = "Canes with a whitish coating, and berries that come off hollow"
+  tell_apart = "Black raspberries ripen earlier, their canes have a white coating that rubs off, and the berry leaves its core behind on the plant. Also edible."
+
+  [[species.lookalikes]]
+  id = "pokeweed"
+  sign = "Smooth, shiny single berries in long hanging chains on a magenta stem"
+  tell_apart = "Pokeweed berries are single, smooth and glossy on long chains from a smooth magenta stem. Blackberries are clusters of tiny beads on prickly canes."
+
+
+[[species]]
+id = "wood-sorrel"
+name = "Yellow wood sorrel"
+scientific = "Oxalis stricta"
+rank = "species"
+kind = "plant"
+role = "edible"
+risk = "beginner"
+season = "Spring through fall"
+months = [5, 6, 7, 8, 9, 10]
+parts = "Leaves, flowers and young green seed pods (lemony)"
+habitat = "Gardens, lawns, fields, sidewalk cracks and forest edges"
+features = [
+  "Three heart-shaped leaflets that fold down at night",
+  "Small yellow flowers with five petals",
+  "Slim, upright seed pods shaped like tiny okra",
+  "A sour, lemony taste",
+]
+safety = [
+  "It contains oxalic acid: eat small amounts, and skip it if you have kidney stones, kidney disease or gout.",
+]
+harvest = "Very common: pick freely where picking is allowed."
+
+  [[species.lookalikes]]
+  id = "white-clover"
+  sign = "Oval leaflets, often with a pale chevron, and round white flower heads"
+  tell_apart = "Clover leaflets are oval, not heart-shaped, and often carry a pale “V”. Its flowers are white or pink balls. Clover isn't dangerous, but it doesn't taste lemony."
+
+
+[[species]]
+id = "mulberries"
+name = "Mulberries"
+scientific = "Morus"
+rank = "genus"
+kind = "plant"
+role = "edible"
+risk = "beginner"
+season = "Berries in June and July"
+months = [6, 7]
+parts = "Ripe berries"
+habitat = "City streets, parks, fencerows and yards"
+features = [
+  "Leaves of several shapes on one tree: plain, mitten-shaped and many-lobed",
+  "Toothed leaf edges, and milky sap in a broken leaf stalk",
+  "Berries like small, long blackberries on short stems",
+  "Ripe berries can be white, pink, red or purple-black, depending on the tree",
+]
+safety = [
+  "Eat only ripe berries: unripe ones, and the milky sap in leaves and stems, can upset your stomach.",
+]
+harvest = "City trees drop lots of fruit; ask before picking on private property."
+
+
+[[species]]
+id = "highbush-blueberry"
+name = "Highbush blueberry"
+scientific = "Vaccinium corymbosum"
+rank = "species"
+kind = "plant"
+role = "edible"
+risk = "beginner"
+season = "Berries in July and August"
+months = [7, 8]
+parts = "Ripe berries"
+habitat = "Bog and swamp edges, wet thickets and acidic woods"
+features = [
+  "A shrub 1 to 4 m tall with green-to-red, speckled twigs",
+  "Small white, bell-shaped flowers in spring",
+  "Blue berries with a five-pointed “crown” on the bottom",
+  "Many tiny, soft seeds inside each berry",
+]
+safety = [
+  "Check every berry for the crown, along with the whole plant. The crown is a good first check against dark, poisonous berries, but not the only one.",
+]
+harvest = "Leave plenty for birds and other wildlife; boggy ground can be soft underfoot."
+
+  [[species.lookalikes]]
+  id = "common-buckthorn"
+  sign = "Black berries with no crown, packed tight where the leaves meet the twig, on twigs ending in a thorn"
+  tell_apart = "Buckthorn berries have no star-shaped crown, sit in tight clusters at the leaf bases, and hold 3 or 4 seeds. Many twig tips end in a short thorn. Buckthorn is a harsh laxative. Glossy buckthorn, common in wet thickets like blueberry's, has no thorns: go by the missing crown and the berries packed at the leaf bases."
+
+  [[species.lookalikes]]
+  id = "pokeweed"
+  sign = "Glossy single berries in long hanging chains on a magenta stem, with no crown"
+  tell_apart = "Pokeweed berries hang in long chains from a smooth, non-woody magenta stem and have no crown. Blueberries grow on woody shrubs and each berry has a crown."
+
+
+[[species]]
+id = "serviceberry"
+name = "Serviceberry"
+also_called = "juneberry, shadbush"
+scientific = "Amelanchier"
+rank = "genus"
+kind = "plant"
+role = "edible"
+risk = "beginner"
+season = "Berries in June and July"
+months = [6, 7]
+parts = "Ripe berries"
+habitat = "Forest edges and hillsides; also a common street and yard tree"
+features = [
+  "Smooth gray bark with faint vertical streaks",
+  "Clouds of white, five-petaled flowers in early spring, before most trees leaf out",
+  "Oval leaves with fine teeth",
+  "Red-to-purple berries with a crown on the bottom, like a blueberry, and soft seeds",
+]
+safety = [
+  "Like apple seeds, the seeds hold small amounts of cyanide-forming compounds. Eating whole berries is fine; don't crush large amounts of seeds.",
+]
+harvest = "Birds love them: pick early in the day, and leave some."
+
+  [[species.lookalikes]]
+  id = "common-buckthorn"
+  sign = "Black berries with no crown, packed tight where the leaves meet the twig, on twigs ending in a thorn"
+  tell_apart = "Buckthorn berries have no crown and cluster tightly along the twig at the leaf bases; many twig tips end in a thorn (glossy buckthorn has none). Serviceberries hang in loose clusters and each has a crown."
+
+
+[[species]]
+id = "black-walnut"
+name = "Black walnut"
+scientific = "Juglans nigra"
+rank = "species"
+kind = "plant"
+role = "edible"
+risk = "beginner"
+season = "Nuts drop in September and October"
+months = [9, 10]
+parts = "Nuts (after husking, drying and cracking)"
+habitat = "Fencerows, river bottoms, forest edges and city parks"
+features = [
+  "Long feather-like leaves with 15 to 23 narrow leaflets, often missing the end leaflet",
+  "Round green husks the size of a tennis ball, with a citrusy smell",
+  "Dark bark with deep ridges in a diamond pattern",
+  "Twigs with a chambered pith (tiny compartments) when cut lengthwise",
+]
+safety = [
+  "Skip it if you have a tree nut allergy.",
+  "Throw out nuts that are moldy, black inside or shriveled: molds can make toxins.",
+  "Husks stain skin dark brown for days, so wear gloves.",
+]
+harvest = "Gather nuts from the ground in fall and remove the husks soon."
+
+  [[species.lookalikes]]
+  id = "horse-chestnut"
+  sign = "Fan-shaped leaves of 5 to 7 leaflets from one point, and shiny brown nuts in a spiky husk"
+  tell_apart = "Horse chestnut and buckeye leaves spread from one point like fingers, and their shiny brown nuts sit in spiky or leathery husks. Walnut leaves are long rows of leaflets, and the nut sits in a smooth green husk."
+
+
+[[species]]
+id = "shagbark-hickory"
+name = "Shagbark hickory"
+scientific = "Carya ovata"
+rank = "species"
+kind = "plant"
+role = "edible"
+risk = "beginner"
+season = "Nuts drop in September and October"
+months = [9, 10]
+parts = "Nuts"
+habitat = "Hardwood forests and fencerows"
+features = [
+  "Gray bark peeling off in long, curling strips",
+  "Leaves usually of 5 leaflets, the top three much larger",
+  "Round nuts in a thick husk that splits into four parts",
+  "Stout twigs with large buds",
+]
+safety = [
+  "Skip it if you have a tree nut allergy.",
+  "Throw out moldy or shriveled nuts.",
+]
+harvest = "Squirrels compete hard: gather soon after the nuts drop."
+
+  [[species.lookalikes]]
+  id = "horse-chestnut"
+  sign = "Fan-shaped leaves of 5 to 7 leaflets from one point, and shiny brown nuts in a spiky husk"
+  tell_apart = "Horse chestnut leaflets all spread from one point like fingers, and the branches grow in opposite pairs. Hickory leaflets line up along a stalk, and the nut's husk splits into four woody parts."
+
+
+[[species]]
+id = "apples"
+name = "Apples and crabapples"
+scientific = "Malus"
+rank = "genus"
+kind = "plant"
+role = "edible"
+risk = "beginner"
+season = "Fruit from August to November"
+months = [8, 9, 10, 11]
+parts = "Fruit (crabapples are sour and best cooked)"
+habitat = "Old farms, fencerows, roadsides, parks and street trees"
+features = [
+  "Oval, toothed leaves on short, spur-like twigs",
+  "Pink-and-white, five-petaled flowers in spring",
+  "Round fruit with a five-pointed star of seed chambers when cut across",
+  "The dried remains of the flower at the bottom of the fruit",
+]
+safety = [
+  "Don't eat lots of seeds: they contain cyanide-forming compounds.",
+  "Street and park trees may be sprayed; ask before eating.",
+]
+harvest = "Many old and city trees are public; respect private yards."
+
+
+[[species]]
+id = "wild-roses"
+name = "Wild roses (rose hips)"
+scientific = "Rosa"
+rank = "genus"
+kind = "plant"
+role = "edible"
+risk = "beginner"
+season = "Hips from late summer through winter; petals in early summer"
+months = [6, 8, 9, 10, 11, 12, 1, 2]
+parts = "Ripe hips (the outer flesh) and flower petals"
+habitat = "Fields, hedgerows, coastal dunes and roadsides"
+features = [
+  "Thorny shrubs with leaves of 5 to 11 toothed leaflets",
+  "Five-petaled pink or white flowers",
+  "Red to orange hips with the dried remains of the flower at the tip",
+  "Hips packed with hairy seeds inside",
+]
+safety = [
+  "Scrape out the seeds and the fine hairs around them: the hairs irritate the mouth and gut.",
+]
+harvest = "Hips often taste best after a frost; leave plenty for birds."
+
+  [[species.lookalikes]]
+  id = "bittersweet-nightshade"
+  sign = "Glossy, oval red berries hanging in loose clusters from a thornless vine with purple star flowers"
+  tell_apart = "Bittersweet nightshade is a scrambling vine with no thorns. Its berries are glossy, juicy and egg-shaped, often green, orange and red on one cluster, and its flowers are purple with a yellow cone. Rose hips grow on thorny shrubs and carry the dried flower at the tip."
+
+  [[species.lookalikes]]
+  id = "asiatic-bittersweet"
+  sign = "Yellow husks splitting open to show red-orange berries along a twining vine"
+  tell_apart = "Oriental bittersweet's small, round fruits burst out of yellow husks and line the vine where the leaves join it. No thorns, and no dried flower at the tip."
+
+
+[[species]]
+id = "garlic-mustard"
+name = "Garlic mustard"
+scientific = "Alliaria petiolata"
+rank = "species"
+kind = "plant"
+role = "edible"
+risk = "beginner"
+season = "Leaves from fall through spring; flowers in April and May"
+months = [3, 4, 5, 10, 11]
+parts = "Leaves, flowers, young stems, seeds and roots"
+habitat = "Shady forest edges, trails, yards and floodplains (an invasive plant)"
+features = [
+  "First-year plants: a low rosette of rounded, kidney-shaped, scalloped leaves",
+  "Second-year plants: tall stalks with triangular, toothed leaves",
+  "Small white flowers with four petals in a cross",
+  "Crushed leaves smell like garlic",
+]
+safety = [
+  "It releases a little cyanide when chewed, most in the youngest leaves of first-year plants. Eat it raw only occasionally and in small amounts; chopping and letting it sit, soaking or cooking lowers it.",
+]
+harvest = "It's invasive in North America: pull whole plants before they seed, and bag what you don't eat."
+
+  [[species.lookalikes]]
+  id = "violet"
+  sign = "Heart-shaped leaves with no garlic smell, and purple five-petaled flowers"
+  tell_apart = "Violet leaves are heart-shaped and have no smell when crushed, and violets flower in purple (sometimes white or yellow) with five petals. Garlic mustard smells of garlic and has four-petaled white flowers. Violets are edible too."
+
+  [[species.lookalikes]]
+  id = "lesser-celandine"
+  sign = "Glossy, dark-green heart-shaped leaves with no garlic smell, and shiny yellow flowers with 8 to 12 petals"
+  tell_apart = "Lesser celandine's leaves are thick, hairless and shiny, with no garlic smell, and it makes bright yellow, star-like flowers in early spring. Garlic mustard's leaves are matte, crinkly and garlicky."
+
+
+# =============================================================================
+# EDIBLE PLANTS: take care
+# =============================================================================
+
+[[species]]
+id = "violet"
+name = "Common blue violet"
+scientific = "Viola sororia"
+rank = "species"
+kind = "plant"
+role = "edible"
+risk = "take-care"
+season = "Leaves and flowers in April and May"
+months = [4, 5]
+parts = "Young leaves and flowers"
+habitat = "Lawns, woods, stream banks and gardens"
+features = [
+  "Heart-shaped leaves with scalloped edges on long stalks from the ground",
+  "Purple-blue flowers with five petals, the lower petal marked with dark veins",
+  "Leaves and flowers rise on separate stalks from the base",
+  "No smell when the leaves are crushed",
+]
+safety = [
+  "Don't eat the roots or seeds: they can make you vomit.",
+  "Garden “African violets” are an unrelated plant; this card is about wild Viola.",
+]
+harvest = "Take a few leaves and flowers from each plant."
+
+  [[species.lookalikes]]
+  id = "lesser-celandine"
+  sign = "Glossy, dark-green leaves and shiny yellow flowers with 8 to 12 petals"
+  tell_apart = "Lesser celandine's leaves are thick, hairless and shiny, its flowers are bright yellow with 8 to 12 petals, and it has small tubers at the roots. Violet leaves are matte and finely scalloped, and violet flowers have 5 petals. Some violets are yellow, so count the petals."
+
+  [[species.lookalikes]]
+  id = "garlic-mustard"
+  sign = "Crushed leaves smell of garlic, and the flowers are white with four petals"
+  tell_apart = "Young garlic mustard leaves look like violet leaves, but they smell of garlic when crushed. Both are edible, so this mix-up is harmless."
+
+
+[[species]]
+id = "chickweed"
+name = "Common chickweed"
+scientific = "Stellaria media"
+rank = "species"
+kind = "plant"
+role = "edible"
+risk = "take-care"
+season = "Cool weather: early spring, fall, and mild spells in winter"
+months = [3, 4, 5, 10, 11]
+parts = "Tender stems, leaves and flowers"
+habitat = "Gardens, lawns, fields and disturbed ground"
+features = [
+  "Low, sprawling mats with small, pointed oval leaves in pairs",
+  "Tiny white flowers with 5 petals split so deeply they look like 10",
+  "A single line of fine hairs down one side of the stem, switching sides at each leaf pair",
+  "Pull a stem apart and a stretchy inner core holds it together",
+]
+safety = [
+  "Eat in moderation, like any green.",
+]
+harvest = "Snip the top few inches so the plant regrows."
+
+  [[species.lookalikes]]
+  id = "scarlet-pimpernel"
+  sign = "Square stems with no line of hairs, black dots under the leaves, and orange-red flowers"
+  tell_apart = "Scarlet pimpernel has square, hairless stems, leaves dotted with black underneath, and salmon-orange (sometimes blue) flowers with 5 whole petals. Chickweed has round stems with one line of hairs and white flowers."
+
+  [[species.lookalikes]]
+  id = "spotted-spurge"
+  sign = "White milky sap when a stem is broken"
+  tell_apart = "Spurges bleed white milky sap when broken; chickweed's sap is clear. Spurge leaves are often marked with a red-purple spot."
+
+
+[[species]]
+id = "purslane"
+name = "Common purslane"
+scientific = "Portulaca oleracea"
+rank = "species"
+kind = "plant"
+role = "edible"
+risk = "take-care"
+season = "June to September"
+months = [6, 7, 8, 9]
+parts = "Leaves and stems, raw or cooked"
+habitat = "Garden beds, sidewalk cracks, parking lots and other hot, sunny ground"
+features = [
+  "Thick, fleshy, paddle-shaped leaves",
+  "Smooth, succulent, reddish stems that sprawl in mats",
+  "Small yellow flowers that open only in sunshine",
+  "Clear, watery sap, never milky",
+]
+safety = [
+  "It contains oxalates: eat in moderation, and skip it if you have kidney stones.",
+  "Plants in sidewalk cracks and lots can carry pollutants; pick from clean soil.",
+]
+harvest = "Cut stems above the base so the plant regrows."
+
+  [[species.lookalikes]]
+  id = "spotted-spurge"
+  sign = "Thin, wiry stems, small flat leaves often with a red spot, and white milky sap"
+  tell_apart = "Spotted spurge hugs the ground with thin, wiry stems and small flat leaves that often have a reddish blotch. Break a stem and it bleeds white milky sap. Purslane's leaves are plump and juicy, and its sap is clear."
+
+
+[[species]]
+id = "stinging-nettle"
+name = "Stinging nettle"
+scientific = "Urtica dioica"
+rank = "species"
+kind = "plant"
+role = "edible"
+risk = "take-care"
+season = "Young tops in April and May (and regrowth after cutting)"
+months = [4, 5, 6]
+parts = "Young leaves and tender tops, cooked or dried"
+habitat = "Rich, moist soil: stream banks, forest edges and old farmyards"
+features = [
+  "Square stems covered in stinging hairs",
+  "Leaves in opposite pairs, coarsely toothed, lance- to heart-shaped",
+  "Strings of tiny greenish flowers hanging where the leaves meet the stem",
+  "Grows in dense patches",
+]
+safety = [
+  "Wear gloves. Cooking, steaming or drying takes away the sting; never eat it raw.",
+  "Pick young plants before they flower. Many foragers avoid older leaves, which turn gritty and may irritate the urinary tract.",
+]
+harvest = "Snip the top four leaves; the plant regrows."
+
+  [[species.lookalikes]]
+  id = "wood-nettle"
+  sign = "Leaves that alternate up the stem instead of growing in pairs"
+  tell_apart = "Wood nettle also stings, but its broad leaves alternate along the stem rather than growing in opposite pairs, and it prefers shady woods. It's edible too."
+
+  [[species.lookalikes]]
+  id = "purple-dead-nettle"
+  sign = "No stinging hairs, purple-tinged top leaves and small pink-purple flowers"
+  tell_apart = "Purple dead-nettle has a square stem too, but no sting. It's small, with purple-tinged upper leaves and pink-purple flowers in early spring. Harmless and edible."
+
+
+[[species]]
+id = "lambs-quarters"
+name = "Lamb's quarters"
+also_called = "goosefoot, wild spinach"
+scientific = "Chenopodium album"
+rank = "species"
+kind = "plant"
+role = "edible"
+risk = "take-care"
+season = "Young plants from May to July"
+months = [5, 6, 7]
+parts = "Young leaves and tips (best cooked); seeds"
+habitat = "Gardens, farm fields, vacant lots and disturbed soil"
+features = [
+  "Diamond- or goose-foot-shaped leaves with wavy teeth",
+  "New leaves dusted with a white, mealy powder that makes water bead up",
+  "Stems often streaked with red or purple",
+  "Dense clusters of tiny gray-green flower balls at the top",
+]
+safety = [
+  "It contains oxalates: eat it cooked and in moderation.",
+  "Plants from heavily fertilized fields can build up nitrates; pick from unfertilized ground.",
+]
+harvest = "Pinch off the tender tops; it's very common."
+
+  [[species.lookalikes]]
+  id = "eastern-black-nightshade"
+  sign = "No white powder on the young leaves; small white star flowers; green berries that turn black"
+  tell_apart = "Black nightshade's leaves are smooth, never mealy, and it makes small white star-shaped flowers and clusters of berries. Young lamb's quarters always has the white powder on its newest leaves."
+
+
+[[species]]
+id = "staghorn-sumac"
+name = "Staghorn sumac"
+scientific = "Rhus typhina"
+rank = "species"
+kind = "plant"
+role = "edible"
+risk = "take-care"
+season = "Berry clusters from July to September, best before heavy rain"
+months = [7, 8, 9]
+parts = "Red berry clusters, soaked in cold water for a lemony drink"
+habitat = "Roadsides, field edges and dry slopes"
+features = [
+  "Thick, fuzzy branches like a deer's antlers in velvet",
+  "Long leaves with 11 to 31 toothed leaflets",
+  "Upright, cone-shaped clusters of fuzzy dark-red berries",
+  "Brilliant red fall color",
+]
+safety = [
+  "Sumac is related to cashews and mangoes: skip it if you're allergic to them.",
+  "Soak in cold water (hot water draws out bitter tannins), then strain through a cloth to remove the fine hairs.",
+]
+harvest = "Lick a berry first: if it tastes sour, the cluster is ready."
+
+  [[species.lookalikes]]
+  id = "poison-sumac"
+  sign = "Smooth-edged leaflets on red stalks, hanging clusters of whitish berries, in swampy ground"
+  tell_apart = "Poison sumac has 7 to 13 smooth-edged leaflets on reddish stalks, drooping clusters of whitish berries, and grows in swamps and bogs. Staghorn sumac has toothed leaflets and upright red clusters, on dry ground."
+
+  [[species.lookalikes]]
+  id = "tree-of-heaven"
+  sign = "Leaflets with one or two blunt teeth near the base, and a burnt-peanut-butter smell"
+  tell_apart = "Tree of heaven's leaflets are smooth-edged except for a blunt tooth or two near the base, crushed leaves smell unpleasant, and it makes flat, papery seed clusters instead of fuzzy red berries."
+
+
+[[species]]
+id = "fiddleheads"
+name = "Ostrich fern fiddleheads"
+scientific = "Matteuccia struthiopteris"
+rank = "species"
+kind = "plant"
+role = "edible"
+risk = "take-care"
+season = "About two weeks in late April and May"
+months = [4, 5]
+parts = "Tightly coiled young fronds (fiddleheads), well cooked"
+habitat = "River and stream floodplains, and moist, rich woods"
+features = [
+  "Bright green, smooth fiddleheads with thin, brown, papery scales",
+  "A deep U-shaped groove on the inner side of the stalk, like celery",
+  "Grows in vase-shaped clumps",
+  "Last year's dark brown, feather-like fertile fronds often stand in the clump",
+]
+safety = [
+  "Never eat them raw: undercooked fiddleheads have caused food-poisoning outbreaks.",
+  "Health Canada's advice: remove as much of the brown papery husk as you can, wash in several changes of cold water, then boil for 15 minutes or steam for 10 to 12 minutes, and throw out the cooking water.",
+  "Boil or steam them before sautéing, frying or baking: a quick sauté isn't enough.",
+]
+harvest = "Take no more than about half the fiddleheads from each clump, so the plant survives."
+
+  [[species.lookalikes]]
+  id = "bracken-fern"
+  sign = "A single stem splitting into three fuzzy, claw-like curls, with no U-shaped groove"
+  tell_apart = "Bracken grows as single stems, not clumps. Its fiddlehead looks like a bird's claw with three parts, it's fuzzy, and the stalk has no deep U-groove. Bracken contains a compound linked to cancer."
+
+  [[species.lookalikes]]
+  id = "cinnamon-fern"
+  sign = "Fiddleheads wrapped in thick, woolly, cinnamon-colored fuzz"
+  tell_apart = "Cinnamon fern fiddleheads are covered in woolly fuzz. Ostrich fern fiddleheads are smooth and green, with only thin papery brown scales."
+
+
+[[species]]
+id = "ramps"
+name = "Ramps"
+also_called = "wild leek"
+scientific = "Allium tricoccum"
+rank = "species"
+kind = "plant"
+role = "edible"
+risk = "take-care"
+season = "Leaves in April and May, before the trees leaf out"
+months = [4, 5]
+parts = "Leaves (the bulbs too, but digging them kills the plant)"
+habitat = "Rich, moist hardwood forests, often under maples and beeches"
+features = [
+  "One to three (sometimes four) smooth, broad, flat leaves rising from the ground",
+  "Lower stem often reddish-purple",
+  "A small white bulb",
+  "A strong onion-garlic smell from every crushed leaf",
+]
+safety = [
+  "Smell each leaf on its own: once your hands smell of onion, the smell test stops working.",
+  "Lily of the valley and false hellebore grow in the same woods and are poisonous. Check the whole plant, not just a leaf.",
+]
+harvest = "Ramps take years to mature. Take one leaf per plant and leave the bulb. Picking is banned or limited in some places, including Québec and some national parks."
+
+  [[species.lookalikes]]
+  id = "lily-of-the-valley"
+  sign = "Two leaves wrapped around one stem, white bell flowers, and no onion smell"
+  tell_apart = "Lily of the valley usually has two leaves clasping a single stem, a stalk of small white bells in May, no bulb and no onion smell. Each ramp leaf rises on its own from a bulb and smells strongly of onion."
+
+  [[species.lookalikes]]
+  id = "false-hellebore"
+  sign = "Accordion-pleated, strongly ribbed leaves folded around a central stalk, and no onion smell"
+  tell_apart = "In April false hellebore comes up as a tight cone of folded, accordion-pleated leaves around a central stalk, and only later grows 1 to 2 m tall. It prefers wetter ground but can grow right beside ramps, so never rule it out by place. There's no onion smell. Ramp leaves are smooth and flat."
+
+
+[[species]]
+id = "wild-grape"
+name = "Riverbank grape"
+also_called = "wild grape"
+scientific = "Vitis riparia"
+rank = "species"
+kind = "plant"
+role = "edible"
+risk = "take-care"
+season = "Young leaves in June; grapes from August to October"
+months = [6, 8, 9, 10]
+parts = "Ripe grapes; young leaves (for wrapping)"
+habitat = "Riverbanks, fencerows and forest edges, climbing into trees"
+features = [
+  "A woody vine with shreddy, peeling bark",
+  "Forked tendrils growing opposite the leaves",
+  "Heart-shaped, toothed leaves, often with three shallow lobes",
+  "Grapes in clusters, each with a few pear-shaped seeds",
+]
+safety = [
+  "Cut a grape open every time: grape seeds are pear-shaped (go by the shape, not the count), while moonseed has one flat, crescent-shaped seed.",
+]
+harvest = "Wild grapes stay sour until after a frost; they make great jelly."
+
+  [[species.lookalikes]]
+  id = "canada-moonseed"
+  sign = "No tendrils, smooth-edged leaves with the stalk joined just inside the edge, and a single crescent-shaped seed"
+  tell_apart = "Moonseed twines without tendrils. Its leaves have smooth edges, and the leaf stalk joins slightly in from the leaf's edge. Each fruit holds one flat, crescent-moon seed. It can be deadly."
+
+  [[species.lookalikes]]
+  id = "virginia-creeper"
+  sign = "Leaves of five leaflets spreading like a hand, and blue-black berries on red stalks"
+  tell_apart = "Virginia creeper's leaves have five separate leaflets, its tendrils end in sticky pads, and its berries hang on bright red stalks. Grape leaves are single and toothed."
+
+  [[species.lookalikes]]
+  id = "porcelain-berry"
+  sign = "Speckled berries in white, lilac, blue and turquoise, and white pith inside the stems"
+  tell_apart = "Porcelain berry looks very grape-like, but its berries are speckled and multicolored, and a cut stem shows white pith (grape pith is brown)."
+
+  [[species.lookalikes]]
+  id = "boston-ivy"
+  sign = "Glossy three-lobed leaves on a vine glued flat to a wall, with tendrils ending in sticky pads"
+  tell_apart = "Boston ivy has grape-like, three-lobed leaves and blue-black berries, but it clings flat to walls and trees with sticky pads at the tendril tips, the way Virginia creeper does. Wild grape tendrils simply coil and wrap."
+
+
+[[species]]
+id = "elderberry"
+name = "American black elderberry"
+scientific = "Sambucus canadensis"
+rank = "species"
+kind = "plant"
+role = "edible"
+risk = "take-care"
+season = "Flowers in June and July; berries in August and September"
+months = [6, 7, 8, 9]
+parts = "Flower clusters (steeped in hot water or cooked), and ripe purple-black berries, cooked"
+habitat = "Wet field edges, ditches, stream banks and roadsides"
+features = [
+  "A woody shrub with many stems and bark dotted with small bumps",
+  "Leaves in opposite pairs, each with 5 to 11 toothed leaflets",
+  "Flat-topped clusters of tiny, creamy-white flowers",
+  "Drooping clusters of small purple-black berries",
+]
+safety = [
+  "Cook the berries: boil them for at least 10 minutes. Raw or unripe berries, seeds, stems, leaves and roots contain compounds that can release cyanide and cause nausea and vomiting.",
+  "Strip every berry off the stems before cooking.",
+]
+harvest = "Take only some clusters from each shrub; birds depend on them."
+
+  [[species.lookalikes]]
+  id = "water-hemlock"
+  sign = "A non-woody stem, and leaves that alternate up the stem and are divided two or three times"
+  tell_apart = "Don't go by the flower clusters: both are flat-topped and branch from one point. Elderberry is a woody, many-stemmed shrub with bumpy bark and leaves in opposite pairs, divided once into 5 to 11 leaflets. Water hemlock is a non-woody plant whose leaves alternate up the stem and are divided two or three times. Pick only from a branch you've followed back to a woody stem."
+
+  [[species.lookalikes]]
+  id = "pokeweed"
+  sign = "Glossy single berries in long hanging chains from magenta stems on a non-woody plant"
+  tell_apart = "Pokeweed berries hang in long chains from a thick magenta stem, and its leaves are large and undivided. Elderberries hang in branched, flat-topped clusters on a woody shrub with compound leaves."
+
+  [[species.lookalikes]]
+  id = "red-elderberry"
+  sign = "Bright red berries in dome-shaped clusters, in early summer"
+  tell_apart = "Red elderberry flowers in early spring in dome-shaped clusters and ripens bright red berries by midsummer. Its berries are more toxic: don't eat them."
+
+
+[[species]]
+id = "black-cherry"
+name = "Black cherry"
+scientific = "Prunus serotina"
+rank = "species"
+kind = "plant"
+role = "edible"
+risk = "take-care"
+season = "Fruit in August and September"
+months = [8, 9]
+parts = "Ripe fruit flesh (not the pits)"
+habitat = "Forest edges, fencerows, old fields and woods"
+features = [
+  "Young bark smooth with horizontal lines; old bark dark and scaly, like burnt potato chips",
+  "Narrow, glossy leaves with fine, inward-curving teeth",
+  "Rusty hairs along the midrib on the underside of the leaf",
+  "Dark purple-black cherries in long hanging clusters, one pit each",
+]
+safety = [
+  "Spit out the pits. Pits, leaves, twigs and bark contain cyanide-forming compounds; wilted leaves are especially dangerous to livestock.",
+  "Eat only fully ripe, dark fruit.",
+]
+harvest = "Birds strip trees fast once the fruit is ripe."
+
+  [[species.lookalikes]]
+  id = "common-buckthorn"
+  sign = "Black berries packed tight where the leaves meet the twig, several seeds each, and thorn-tipped twigs"
+  tell_apart = "Buckthorn berries sit in tight clusters at the leaf bases and hold 3 or 4 seeds, and many twig tips end in a short thorn (glossy buckthorn has none). Black cherries hang in long strings and have a single pit."
+
+
+[[species]]
+id = "cattail"
+name = "Broadleaf cattail"
+scientific = "Typha latifolia"
+rank = "species"
+kind = "plant"
+role = "edible"
+risk = "take-care"
+season = "Shoots in spring; green flower spikes and pollen in early summer; roots from fall to spring"
+months = [3, 4, 5, 6, 7, 10, 11]
+parts = "Young shoots (the white inner core), immature flower spikes, pollen, starchy roots"
+habitat = "Marshes, ponds, ditches and lake edges"
+features = [
+  "Tall, flat, sword-like leaves that are spongy inside",
+  "Brown, sausage-shaped seed heads (last year's are often still standing)",
+  "Leaves wrapped around each other at the base",
+  "Grows in dense stands in shallow water",
+]
+safety = [
+  "Wetlands collect runoff: pick only from clean water, away from roads, farms and industry.",
+]
+harvest = "Pull shoots from the base, and take from large stands only."
+
+  [[species.lookalikes]]
+  id = "blue-flag-iris"
+  sign = "Leaves overlapping in a flat fan, firm inside (not spongy), and purple-blue flowers"
+  tell_apart = "Iris leaves overlap in a flat fan and are firm inside, not spongy, and the plant makes showy purple-blue (or, in yellow flag iris, yellow) flowers instead of a brown “cattail”. Irises are poisonous."
+
+
+[[species]]
+id = "wintergreen"
+name = "Wintergreen"
+also_called = "teaberry, checkerberry"
+scientific = "Gaultheria procumbens"
+rank = "species"
+kind = "plant"
+role = "edible"
+risk = "take-care"
+season = "Leaves all year; berries from fall through winter"
+months = [10, 11, 12, 1, 2, 3]
+parts = "Leaves (for tea) and red berries"
+habitat = "Acidic forests under oaks and pines"
+features = [
+  "A low evergreen plant, 10 to 15 cm tall",
+  "Glossy, oval, leathery leaves",
+  "Crushed leaves smell strongly of wintergreen",
+  "Single bright-red berries; white bell flowers in summer",
+]
+safety = [
+  "It contains methyl salicylate, a relative of aspirin. Skip it if you're allergic to aspirin, take blood thinners or are pregnant, and keep amounts small.",
+  "Never make or use wintergreen oil or strong extracts: a teaspoon of the oil can kill a young child.",
+]
+harvest = "Take a few leaves and berries from each patch."
+
+  [[species.lookalikes]]
+  id = "partridgeberry"
+  sign = "Tiny round leaves in pairs with a white midvein, and red berries marked with two dots"
+  tell_apart = "Partridgeberry creeps along the ground with small paired leaves, and each red berry carries two little dots. It has no wintergreen smell. Harmless, though bland."
+
+
+[[species]]
+id = "black-locust"
+name = "Black locust flowers"
+scientific = "Robinia pseudoacacia"
+rank = "species"
+kind = "plant"
+role = "edible"
+risk = "take-care"
+season = "Flowers for about two weeks in late May and early June"
+months = [5, 6]
+parts = "Fresh flowers only"
+habitat = "Disturbed ground, roadsides, old fields and city edges"
+features = [
+  "Pairs of short, sharp thorns at the base of each leaf",
+  "Leaves of 7 to 23 small, rounded leaflets",
+  "Hanging clusters of white, fragrant, pea-like flowers",
+  "Deeply furrowed, rope-like bark",
+]
+safety = [
+  "Only the flowers are eaten: the bark, leaves, seeds and pods are poisonous.",
+  "Strip the flowers from their stems before eating.",
+]
+harvest = "Many trees bloom at once; pick the clusters you can reach."
+
+  [[species.lookalikes]]
+  id = "wisteria"
+  sign = "A climbing vine with no thorns, usually purple flower clusters and fuzzy pods"
+  tell_apart = "Wisteria is a woody vine, not a tree, with no thorns and pointed leaflets; its flowers are usually purple (sometimes white). Treat every part of wisteria as poisonous."
+
+
+# =============================================================================
+# EDIBLE PLANTS: experts only
+# =============================================================================
+
+[[species]]
+id = "common-milkweed"
+name = "Common milkweed"
+scientific = "Asclepias syriaca"
+rank = "species"
+kind = "plant"
+role = "edible"
+risk = "experts-only"
+season = "Shoots in May; flower buds in June; young pods in July"
+months = [5, 6, 7]
+parts = "Young shoots, unopened flower buds and young pods, always cooked"
+habitat = "Fields, roadsides and meadows"
+features = [
+  "A thick, unbranched stem covered in fine, soft hair",
+  "Large, opposite, oval leaves with a pale midvein and fuzzy undersides",
+  "White milky sap",
+  "Round clusters of pink-purple, fragrant flowers; warty, teardrop-shaped pods",
+]
+safety = [
+  "Milkweeds contain heart toxins (cardiac glycosides). Only common milkweed is eaten, only its young parts, and only cooked.",
+  "The milky sap can irritate your eyes.",
+]
+harvest = "Monarch caterpillars need milkweed: take little, and only from big patches."
+
+  [[species.lookalikes]]
+  id = "dogbane"
+  sign = "Hairless, often reddish stems that branch near the top, with smaller leaves"
+  tell_apart = "Dogbane shoots are hairless, thinner and often reddish, and the plant branches in its upper half. Milkweed shoots are thick, fuzzy and unbranched. Both have milky sap, so sap alone tells you nothing."
+
+
+[[species]]
+id = "wild-carrot"
+name = "Wild carrot"
+also_called = "Queen Anne's lace"
+scientific = "Daucus carota"
+rank = "species"
+kind = "plant"
+role = "edible"
+risk = "experts-only"
+season = "Roots of first-year plants from fall to spring; flowers in summer"
+months = [3, 4, 6, 7, 8, 9, 10, 11]
+parts = "First-year roots, flowers (as a garnish), seeds (as a spice)"
+habitat = "Roadsides, fields, vacant lots and dry, sunny ground"
+features = [
+  "Hairy stems (“Queen Anne has hairy legs”)",
+  "Lacy, flat-topped white flower clusters, often with one dark purple floret in the center",
+  "A ruff of feathery, finely divided green bracts under the flower cluster",
+  "Smells like carrot when the root or leaves are crushed",
+]
+safety = [
+  "The carrot family includes the deadliest plants in North America. Many experts tell beginners not to harvest any of them.",
+  "First-year plants (the ones with edible roots) are only a rosette of leaves, without the hairy stem, flowers and bracts that tell wild carrot from its deadly relatives. Don't dig roots unless an expert confirms the plant in person.",
+  "Wear gloves: the sap of some relatives (wild parsnip, giant hogweed) causes burns in sunlight.",
+]
+harvest = "Learn it so you can recognize its deadly relatives; leave the harvesting to experts."
+
+  [[species.lookalikes]]
+  id = "poison-hemlock"
+  sign = "Smooth, hairless stems with purple blotches, and a musty, mousy smell"
+  tell_apart = "Poison hemlock has smooth, hairless stems with purple spots, often grows 1.5 to 3 m tall, and smells musty when crushed. It lacks wild carrot's hairy stems and its ruff of feathery bracts."
+
+  [[species.lookalikes]]
+  id = "water-hemlock"
+  sign = "Grows in wet ground; smooth stems often streaked purple; leaf veins end in the notches between the teeth"
+  tell_apart = "Spotted water hemlock grows in wet places and has smooth, hollow stems, often streaked purple. Its leaflet veins run to the notches between the teeth, not to the tips. Don't dig up or cut into a plant you suspect is water hemlock: the roots and stem base hold the most poison. One bite can kill."
+
+  [[species.lookalikes]]
+  id = "fools-parsley"
+  sign = "Hairless stems, and long thin bracts hanging down like a beard under each small flower cluster"
+  tell_apart = "Fool's parsley has hairless stems and no big ruff of feathery bracts under the main flower cluster; instead, long thin bracts hang down on one side of each small cluster. It smells unpleasant, not like carrot."
+
+
+# =============================================================================
+# EDIBLE MUSHROOMS: all experts only
+# Never eat a wild mushroom unless an expert has identified that exact
+# mushroom in person. The app shows these rules on every mushroom card.
+# =============================================================================
+
+[[species]]
+id = "chicken-of-the-woods"
+name = "Chicken of the woods"
+also_called = "sulphur shelf"
+scientific = "Laetiporus"
+rank = "genus"
+kind = "mushroom"
+role = "edible"
+risk = "experts-only"
+season = "June to October"
+months = [6, 7, 8, 9, 10]
+parts = "The young, tender outer edges of the shelves, well cooked"
+habitat = "On living or dead hardwood trees, stumps and logs, especially oaks"
+features = [
+  "Overlapping shelves growing straight out of wood, with no stem",
+  "Bright orange to salmon on top, with a sulphur-yellow edge",
+  "Underside covered in tiny pores, not gills",
+  "Firm, juicy flesh when young; chalky and crumbly when old",
+]
+safety = [
+  "Cook it thoroughly, and eat only a little the first time: some people react even to good specimens.",
+  "Many foragers avoid ones growing on conifers, eucalyptus or locust trees, which are blamed for more bad reactions.",
+]
+harvest = "Take the soft outer edges and leave the tough base."
+
+  [[species.lookalikes]]
+  id = "jack-o-lantern"
+  sign = "Sharp true gills under caps on stems, growing in tight clusters"
+  tell_apart = "Jack-o'-lanterns are orange too, but they have bladed gills underneath, and their caps sit on stems in tight clusters. Chicken of the woods has pores (no gills) and grows as stemless shelves."
+
+
+[[species]]
+id = "giant-puffball"
+name = "Giant puffball"
+scientific = "Calvatia gigantea"
+rank = "species"
+kind = "mushroom"
+role = "edible"
+risk = "experts-only"
+season = "August to October"
+months = [8, 9, 10]
+parts = "The inside of young puffballs, only when it is pure white throughout"
+habitat = "Lawns, meadows, pastures and forest edges, on the ground"
+features = [
+  "A large white ball, from softball to beach-ball size",
+  "Smooth, leathery white skin, with no stem or only a cord-like base",
+  "Inside a young one: solid, pure white and even, like fresh mozzarella or tofu",
+  "Turns yellow, then olive-brown and powdery, as it ages",
+]
+safety = [
+  "Slice every puffball from top to bottom. Any outline of a cap, gills or stem inside means it's a young Amanita: deadly.",
+  "Eat it only if it is pure white and even all the way through; throw out anything yellowing, purple or dark inside.",
+  "Most deadly mix-ups happen with small “puffballs”. A giant puffball is big, but cut every one anyway.",
+]
+harvest = "Pick young, firm ones; leave old ones to spread their spores."
+
+  [[species.lookalikes]]
+  id = "destroying-angel"
+  sign = "When cut top to bottom, the outline of a cap, gills and stem inside an egg-like button"
+  tell_apart = "A young destroying angel starts as a white, egg-like button in a sac. Cut it lengthwise and you see the outline of a developing mushroom. A puffball is plain white inside, with no structure at all."
+
+  [[species.lookalikes]]
+  id = "death-cap"
+  sign = "An egg-like button with a mushroom silhouette inside, sometimes with a greenish cap"
+  tell_apart = "Death cap buttons hide a cap, gills and stem inside, just like the destroying angel. Puffballs are plain white inside. Death cap causes most mushroom-poisoning deaths in the world."
+
+  [[species.lookalikes]]
+  id = "common-earthball"
+  sign = "Thick, warty, yellow-brown skin and a dark purple-black inside"
+  tell_apart = "Earthballs have thick, scaly, yellowish skin and turn purple-black inside early. Puffballs have thin skin and stay white inside while young."
+
+
+[[species]]
+id = "morels"
+name = "Morels"
+scientific = "Morchella"
+rank = "genus"
+kind = "mushroom"
+role = "edible"
+risk = "experts-only"
+season = "Late April to May"
+months = [4, 5]
+parts = "Caps and stems, well cooked (never raw)"
+habitat = "Near dead or dying elms, old apple orchards, ash and tulip trees, and burned or disturbed ground"
+features = [
+  "A honeycomb cap of pits and ridges",
+  "The cap is fused to the stem (at its bottom edge in most kinds; about halfway up in “half-free” morels)",
+  "Completely hollow from cap tip to stem base when sliced lengthwise",
+  "Cream, yellow, gray or black, depending on the kind",
+]
+safety = [
+  "Slice every morel lengthwise: a true morel is one continuous hollow space.",
+  "Never eat morels raw. Cook them thoroughly: raw or undercooked morels cause stomach illness.",
+  "Avoid morels from old orchards: the soil can hold lead and arsenic from old pesticides.",
+]
+harvest = "Cut at the base, and carry them in a mesh bag."
+
+  [[species.lookalikes]]
+  id = "false-morel"
+  sign = "Brain-like, wrinkled, reddish-brown lobes instead of pits, and cottony or chambered insides"
+  tell_apart = "False morels have wavy, brain-like lobes rather than pits and ridges, and inside they are stuffed with cottony fibers or several chambers, not one hollow tube. They can be deadly."
+
+  [[species.lookalikes]]
+  id = "early-false-morel"
+  sign = "A thimble-like cap hanging free from the stem, attached only at the very top"
+  tell_apart = "This false morel's cap attaches only at the top and hangs like a skirt, and its stem is filled with cottony wisps. True morel caps are fused to the stem and the whole mushroom is hollow."
+
+
+[[species]]
+id = "chanterelles"
+name = "Chanterelles"
+scientific = "Cantharellus"
+rank = "genus"
+kind = "mushroom"
+role = "edible"
+risk = "experts-only"
+season = "July to September, after rain"
+months = [7, 8, 9]
+parts = "The whole mushroom, cooked"
+habitat = "On the ground in hardwood forests, especially near oaks and beeches"
+features = [
+  "An egg-yolk yellow to orange cap, often wavy at the edge",
+  "Blunt, forked ridges (false gills) that run down the stem",
+  "Solid white flesh inside that pulls apart like string cheese",
+  "Grows singly or scattered from soil, not in tight clusters from wood",
+]
+safety = [
+  "Check the underside: real chanterelles have blunt, forked ridges, not sharp, knife-like gills.",
+  "Cut one open: the flesh should be white inside.",
+]
+harvest = "Cut at the base, and leave the small ones to grow."
+
+  [[species.lookalikes]]
+  id = "jack-o-lantern"
+  sign = "Sharp true gills, orange flesh inside, and tight clusters growing from wood or buried roots"
+  tell_apart = "Jack-o'-lanterns grow in tight bunches from wood (sometimes buried roots), have sharp, crowded true gills, and are orange inside. Chanterelles grow singly from soil, with blunt ridges and white flesh."
+
+  [[species.lookalikes]]
+  id = "false-chanterelle"
+  sign = "Thin, crowded, true gills that fork, and a deep orange cap, often near conifers"
+  tell_apart = "The false chanterelle has thin, true gills that fork evenly, a softer cap, and often grows near conifers or on woody debris. Chanterelles have blunt, shallow ridges."
+
+
+# =============================================================================
+# LOOKALIKES: plants
+# =============================================================================
+
+[[species]]
+id = "cats-ear"
+name = "Cat's-ear"
+also_called = "false dandelion"
+scientific = "Hypochaeris radicata"
+rank = "species"
+kind = "plant"
+role = "lookalike"
+danger = "harmless"
+harm = "Not considered dangerous to people (it can harm horses)."
+habitat = "Lawns, roadsides and pastures"
+features = [
+  "A rosette of coarsely hairy, lobed leaves",
+  "Thin, wiry, solid stalks that branch, with several yellow flower heads",
+  "Small scale-like bracts along the stalks",
+]
+
+[[species]]
+id = "mock-strawberry"
+name = "Mock strawberry"
+scientific = "Potentilla indica"
+rank = "species"
+kind = "plant"
+role = "lookalike"
+danger = "harmless"
+harm = "Not poisonous, but nearly tasteless."
+habitat = "Lawns, shady yards and woodland edges"
+features = [
+  "Yellow, five-petaled flowers",
+  "Round red berries that face upward, with seeds on tiny bumps",
+  "Three toothed leaflets and trailing runners",
+]
+
+[[species]]
+id = "white-clover"
+name = "White clover"
+scientific = "Trifolium repens"
+rank = "species"
+kind = "plant"
+role = "lookalike"
+danger = "harmless"
+harm = "Not dangerous; edible in small amounts."
+habitat = "Lawns, paths and fields"
+features = [
+  "Three oval leaflets, often with a pale chevron",
+  "Round white flower heads",
+  "Creeping stems that root along the ground",
+]
+
+[[species]]
+id = "pokeweed"
+name = "Pokeweed"
+scientific = "Phytolacca americana"
+rank = "species"
+kind = "plant"
+role = "lookalike"
+danger = "toxic"
+harm = "All parts are poisonous, young shoots included; the roots and seeds are worst. Vomiting and diarrhea, and in severe cases trouble breathing. Especially dangerous to children. Wear gloves: the sap can get in through cuts."
+habitat = "Field edges, clearings, yards and disturbed ground"
+features = [
+  "Thick, smooth, magenta-to-red stems up to 3 m tall",
+  "Large, smooth, undivided leaves",
+  "Long hanging chains of glossy purple-black berries, each slightly flattened",
+]
+
+[[species]]
+id = "common-buckthorn"
+name = "Common buckthorn"
+scientific = "Rhamnus cathartica"
+rank = "species"
+kind = "plant"
+role = "lookalike"
+danger = "toxic"
+harm = "Berries are a harsh laxative and cause vomiting and stomach cramps. Its thornless cousin, glossy buckthorn, common in wet thickets, is just as unsafe."
+habitat = "Forest edges, hedgerows and city woods (an invasive shrub)"
+features = [
+  "Many twig tips end in a short thorn",
+  "Oval leaves whose veins curve toward the tip",
+  "Black berries packed at the leaf bases, with 3 or 4 seeds each",
+]
+
+[[species]]
+id = "horse-chestnut"
+name = "Horse chestnut"
+scientific = "Aesculus hippocastanum"
+rank = "species"
+kind = "plant"
+role = "lookalike"
+danger = "toxic"
+harm = "Nuts, leaves and bark are poisonous: severe stomach upset, and worse in large amounts. Native buckeyes are just as dangerous."
+habitat = "Parks, streets and yards (planted)"
+features = [
+  "Fan-shaped leaves of 5 to 7 leaflets spreading from one point",
+  "Branches and leaves in opposite pairs",
+  "Shiny brown nut with a pale “eye”, in a spiky green husk",
+]
+
+[[species]]
+id = "bittersweet-nightshade"
+name = "Bittersweet nightshade"
+scientific = "Solanum dulcamara"
+rank = "species"
+kind = "plant"
+role = "lookalike"
+danger = "toxic"
+harm = "Berries and leaves contain solanine: vomiting and diarrhea, and serious illness in children."
+habitat = "Thickets, stream banks, fences and yard edges"
+features = [
+  "A scrambling vine with no thorns",
+  "Purple, star-shaped flowers with a yellow cone in the center",
+  "Glossy oval berries turning from green to orange to red",
+]
+
+[[species]]
+id = "asiatic-bittersweet"
+name = "Oriental bittersweet"
+scientific = "Celastrus orbiculatus"
+rank = "species"
+kind = "plant"
+role = "lookalike"
+danger = "toxic"
+harm = "Considered poisonous: don't eat any part of it."
+habitat = "Forest edges, roadsides and old fields (an invasive vine)"
+features = [
+  "A twining woody vine that strangles trees",
+  "Rounded, finely toothed leaves",
+  "Yellow husks splitting open to show red-orange berries along the stem",
+]
+
+[[species]]
+id = "lesser-celandine"
+name = "Lesser celandine"
+scientific = "Ficaria verna"
+rank = "species"
+kind = "plant"
+role = "lookalike"
+danger = "toxic"
+harm = "Poisonous raw: it can blister skin and irritate the mouth and stomach. It spreads aggressively."
+habitat = "Floodplains, stream banks, moist woods and lawns in early spring (invasive)"
+features = [
+  "Glossy, dark-green, heart-shaped leaves",
+  "Shiny yellow flowers with 8 to 12 petals",
+  "Small finger-like tubers at the roots",
+]
+
+[[species]]
+id = "scarlet-pimpernel"
+name = "Scarlet pimpernel"
+scientific = "Lysimachia arvensis"
+rank = "species"
+kind = "plant"
+role = "lookalike"
+danger = "toxic"
+harm = "Poisonous if eaten, and its sap can irritate skin."
+habitat = "Gardens, fields and waste ground"
+features = [
+  "Square, hairless stems",
+  "Small leaves with black dots underneath",
+  "Salmon-orange (sometimes blue) flowers with 5 petals that close in cloudy weather",
+]
+
+[[species]]
+id = "spotted-spurge"
+name = "Spotted spurge"
+scientific = "Euphorbia maculata"
+rank = "species"
+kind = "plant"
+role = "lookalike"
+danger = "toxic"
+harm = "The milky sap irritates skin and eyes, and the plant is toxic if eaten."
+habitat = "Sidewalk cracks, gardens, lawns and gravel"
+features = [
+  "A ground-hugging mat of thin, wiry, reddish stems",
+  "Small, flat oval leaves, often with a red-purple spot",
+  "White milky sap when broken",
+]
+
+[[species]]
+id = "wood-nettle"
+name = "Wood nettle"
+scientific = "Laportea canadensis"
+rank = "species"
+kind = "plant"
+role = "lookalike"
+danger = "harmless"
+harm = "Not dangerous to eat (it's edible when cooked), but its hairs sting."
+habitat = "Shady, moist woods and stream banks"
+features = [
+  "Broad, toothed leaves that alternate up the stem",
+  "Stinging hairs on stems and leaves",
+  "Loose, branching clusters of tiny greenish flowers",
+]
+
+[[species]]
+id = "purple-dead-nettle"
+name = "Purple dead-nettle"
+scientific = "Lamium purpureum"
+rank = "species"
+kind = "plant"
+role = "lookalike"
+danger = "harmless"
+harm = "Not dangerous; it's edible and doesn't sting."
+habitat = "Gardens, lawns and fields in early spring"
+features = [
+  "A square stem with no stinging hairs",
+  "Heart-shaped leaves, purple-tinged near the top",
+  "Small pink-purple flowers in early spring",
+]
+
+[[species]]
+id = "eastern-black-nightshade"
+name = "Eastern black nightshade"
+also_called = "Solanum ptychanthum (older name)"
+scientific = "Solanum emulans"
+rank = "species"
+kind = "plant"
+role = "lookalike"
+danger = "toxic"
+harm = "Leaves and unripe green berries contain solanine: vomiting and diarrhea, and worse in children."
+habitat = "Gardens, farm fields and disturbed ground"
+features = [
+  "Smooth leaves with no white powder",
+  "Small white, star-shaped flowers with a yellow center",
+  "Clusters of berries ripening from green to shiny black",
+]
+
+[[species]]
+id = "poison-sumac"
+name = "Poison sumac"
+scientific = "Toxicodendron vernix"
+rank = "species"
+kind = "plant"
+role = "lookalike"
+danger = "irritant"
+harm = "Causes a severe, blistering rash, worse than poison ivy. Smoke from burning it can damage the lungs."
+habitat = "Swamps, bogs and wet woods"
+features = [
+  "Leaves of 7 to 13 smooth-edged leaflets on reddish stalks",
+  "Hanging clusters of whitish-gray berries",
+  "Grows in wet, swampy ground",
+]
+
+[[species]]
+id = "tree-of-heaven"
+name = "Tree of heaven"
+scientific = "Ailanthus altissima"
+rank = "species"
+kind = "plant"
+role = "lookalike"
+danger = "avoid"
+harm = "Not edible, and its sap can irritate skin."
+habitat = "City lots, roadsides, rail lines and forest edges (invasive)"
+features = [
+  "Long leaves whose leaflets have one or two blunt teeth near the base",
+  "Crushed leaves smell like burnt peanut butter",
+  "Clusters of flat, twisted, papery seeds",
+]
+
+[[species]]
+id = "bracken-fern"
+name = "Bracken fern"
+scientific = "Pteridium aquilinum"
+rank = "species"
+kind = "plant"
+role = "lookalike"
+danger = "toxic"
+harm = "Contains ptaquiloside, a compound linked to cancer; it also poisons livestock."
+habitat = "Dry, open woods, clearings and burned areas"
+features = [
+  "Grows as single stems, not clumps",
+  "Fiddlehead splits into three claw-like parts",
+  "Fuzzy, with no U-shaped groove in the stalk",
+]
+
+[[species]]
+id = "cinnamon-fern"
+name = "Cinnamon fern"
+scientific = "Osmundastrum cinnamomeum"
+rank = "species"
+kind = "plant"
+role = "lookalike"
+danger = "avoid"
+harm = "Not considered a safe edible."
+habitat = "Wet woods, swamps and bogs"
+features = [
+  "Fiddleheads covered in thick, woolly, cinnamon-colored fuzz",
+  "Separate cinnamon-brown fertile fronds in spring",
+  "Grows in clumps in wet ground",
+]
+
+[[species]]
+id = "lily-of-the-valley"
+name = "Lily of the valley"
+scientific = "Convallaria majalis"
+rank = "species"
+kind = "plant"
+role = "lookalike"
+danger = "deadly"
+harm = "Contains heart toxins (cardiac glycosides) that can cause dangerous heart rhythms; it can be fatal."
+habitat = "Shady gardens and woods, often escaped from plantings"
+features = [
+  "Usually two broad leaves wrapped around one stem",
+  "A stalk of small, nodding, white bell flowers in May",
+  "No onion smell; red berries in late summer",
+]
+
+[[species]]
+id = "false-hellebore"
+name = "False hellebore"
+scientific = "Veratrum viride"
+rank = "species"
+kind = "plant"
+role = "lookalike"
+danger = "deadly"
+harm = "Very poisonous: it slows the heart and drops blood pressure, and can be fatal."
+habitat = "Swamps, wet woods and stream banks"
+features = [
+  "Many pleated, strongly ribbed leaves spiraling up a stout stem",
+  "Grows 1 to 2 m tall in wet ground",
+  "Branched spikes of small yellow-green star flowers",
+]
+
+[[species]]
+id = "canada-moonseed"
+name = "Canada moonseed"
+scientific = "Menispermum canadense"
+rank = "species"
+kind = "plant"
+role = "lookalike"
+danger = "deadly"
+harm = "Fruits and roots are poisonous; eating the fruit can be fatal."
+habitat = "Moist woods, stream banks and fencerows"
+features = [
+  "A twining vine with no tendrils",
+  "Smooth-edged, shallowly lobed leaves with the stalk joined just inside the edge",
+  "Blue-black fruit with a single flat, crescent-shaped seed",
+]
+
+[[species]]
+id = "virginia-creeper"
+name = "Virginia creeper"
+scientific = "Parthenocissus quinquefolia"
+rank = "species"
+kind = "plant"
+role = "lookalike"
+danger = "toxic"
+harm = "Berries contain needle-like oxalate crystals that cause mouth pain and vomiting; the sap can irritate skin."
+habitat = "Woods, fences, walls and climbing trees"
+features = [
+  "Leaves of five leaflets spreading from one point",
+  "Tendrils ending in sticky pads",
+  "Blue-black berries on bright red stalks in fall",
+]
+
+[[species]]
+id = "porcelain-berry"
+name = "Porcelain berry"
+scientific = "Ampelopsis glandulosa"
+rank = "species"
+kind = "plant"
+role = "lookalike"
+danger = "avoid"
+harm = "Not edible; an invasive vine."
+habitat = "Forest edges, thickets and vacant lots"
+features = [
+  "Grape-like leaves, often deeply lobed",
+  "Speckled berries in white, lilac, blue and turquoise",
+  "White pith in cut stems",
+]
+
+[[species]]
+id = "water-hemlock"
+name = "Spotted water hemlock"
+scientific = "Cicuta maculata"
+rank = "species"
+kind = "plant"
+role = "lookalike"
+danger = "deadly"
+harm = "Among the most toxic plants in North America: seizures and death can follow within hours, even from a small piece of root."
+habitat = "Wet ground: ditches, marshes, wet meadows and stream banks"
+features = [
+  "Smooth, hollow stems, often streaked or blotched with purple",
+  "Leaflet veins that run to the notches between the teeth, not to the tips",
+  "Umbrella-shaped clusters of small white flowers",
+  "A thickened stem base with chambers inside (don't cut into it: it's the most poisonous part)",
+]
+
+[[species]]
+id = "red-elderberry"
+name = "Red elderberry"
+scientific = "Sambucus racemosa"
+rank = "species"
+kind = "plant"
+role = "lookalike"
+danger = "toxic"
+harm = "Raw berries and seeds cause vomiting; treat it as poisonous."
+habitat = "Moist woods, ravines and forest edges"
+features = [
+  "Dome-shaped (not flat) flower clusters in early spring",
+  "Bright red berries by midsummer",
+  "Brown pith inside older stems",
+]
+
+[[species]]
+id = "blue-flag-iris"
+name = "Blue flag iris"
+scientific = "Iris versicolor"
+rank = "species"
+kind = "plant"
+role = "lookalike"
+danger = "toxic"
+harm = "Roots and leaves are poisonous: burning mouth, vomiting and diarrhea."
+habitat = "Marshes, wet meadows and shorelines"
+features = [
+  "Flat, sword-like leaves overlapping in a fan",
+  "Leaves firm inside, not spongy",
+  "Showy purple-blue flowers in early summer",
+]
+
+[[species]]
+id = "partridgeberry"
+name = "Partridgeberry"
+scientific = "Mitchella repens"
+rank = "species"
+kind = "plant"
+role = "lookalike"
+danger = "harmless"
+harm = "Not dangerous; edible but bland."
+habitat = "Forest floors, often under conifers"
+features = [
+  "Tiny round leaves in pairs with a white midvein",
+  "Creeping mats on the forest floor",
+  "Red berries marked with two dots",
+]
+
+[[species]]
+id = "wisteria"
+name = "Wisteria"
+scientific = "Wisteria"
+rank = "genus"
+kind = "plant"
+role = "lookalike"
+danger = "toxic"
+harm = "Treat every part as poisonous: the seeds and pods cause vomiting and stomach pain."
+habitat = "Gardens, walls and forest edges where it has escaped"
+features = [
+  "A climbing woody vine with no thorns",
+  "Leaves of many pointed leaflets",
+  "Long hanging clusters of purple (sometimes white) flowers, then fuzzy pods",
+]
+
+[[species]]
+id = "dogbane"
+name = "Dogbane"
+also_called = "Indian hemp"
+scientific = "Apocynum cannabinum"
+rank = "species"
+kind = "plant"
+role = "lookalike"
+danger = "toxic"
+harm = "Contains heart toxins (cardiac glycosides)."
+habitat = "Fields, roadsides and stream banks"
+features = [
+  "Hairless, often reddish stems that branch in the upper half",
+  "Smaller, smooth leaves in opposite pairs",
+  "Milky sap, small white bell flowers and long, thin pods in pairs",
+]
+
+[[species]]
+id = "fools-parsley"
+name = "Fool's parsley"
+scientific = "Aethusa cynapium"
+rank = "species"
+kind = "plant"
+role = "lookalike"
+danger = "toxic"
+harm = "Poisonous: it can cause vomiting and other serious symptoms."
+habitat = "Gardens, fields and waste ground"
+features = [
+  "Small, umbrella-shaped clusters of white flowers",
+  "Long, thin bracts hanging down like a beard on one side of each small flower cluster",
+  "Hairless stems and glossy, finely divided, parsley-like leaves with an unpleasant smell",
+]
+
+[[species]]
+id = "boston-ivy"
+name = "Boston ivy"
+scientific = "Parthenocissus tricuspidata"
+rank = "species"
+kind = "plant"
+role = "lookalike"
+danger = "avoid"
+harm = "Not edible: treat the berries as poisonous, like those of its relative Virginia creeper."
+habitat = "City walls, buildings and fences (planted)"
+features = [
+  "Glossy, three-lobed, toothed leaves that look like grape leaves",
+  "Tendrils ending in sticky pads that glue the vine flat to walls",
+  "Blue-black berries in fall",
+]
+
+[[species]]
+id = "poison-hemlock"
+name = "Poison hemlock"
+scientific = "Conium maculatum"
+rank = "species"
+kind = "plant"
+role = "lookalike"
+danger = "deadly"
+harm = "Every part is poisonous: trembling, paralysis, and death when breathing stops."
+habitat = "Roadsides, ditches, field edges and stream banks"
+features = [
+  "Smooth, hairless stems with purple blotches",
+  "Tall (often 1.5 to 3 m), with lacy, fern-like, glossy leaves",
+  "A musty, mousy smell when crushed",
+  "Many small, umbrella-shaped clusters of white flowers",
+]
+
+
+# =============================================================================
+# LOOKALIKES: mushrooms
+# =============================================================================
+
+[[species]]
+id = "jack-o-lantern"
+name = "Jack-o'-lantern mushroom"
+scientific = "Omphalotus illudens"
+rank = "species"
+kind = "mushroom"
+role = "lookalike"
+danger = "toxic"
+harm = "Causes hours to days of severe vomiting, cramps and diarrhea."
+habitat = "In clusters on wood or buried roots, especially oaks"
+features = [
+  "Bright orange caps on stems, in tight clusters",
+  "Sharp, crowded true gills running down the stem",
+  "Orange flesh inside",
+]
+
+[[species]]
+id = "destroying-angel"
+name = "Destroying angel"
+scientific = "Amanita bisporigera"
+rank = "species"
+kind = "mushroom"
+role = "lookalike"
+danger = "deadly"
+harm = "Contains amatoxins, which destroy the liver. Symptoms may not start for 6 to 24 hours, when the damage is already under way."
+habitat = "On the ground in woods, near oaks, beeches and birches"
+features = [
+  "Pure white cap, gills and stem",
+  "A skirt-like ring on the stem",
+  "A cup-like sac at the base, often buried: dig it up to see it",
+  "Starts as a white, egg-like button",
+]
+
+[[species]]
+id = "death-cap"
+name = "Death cap"
+scientific = "Amanita phalloides"
+rank = "species"
+kind = "mushroom"
+role = "lookalike"
+danger = "deadly"
+harm = "Contains amatoxins; responsible for most mushroom-poisoning deaths worldwide."
+habitat = "Under oaks and other trees, often planted ones (introduced to North America)"
+features = [
+  "Greenish-yellow to olive cap (it can be pale)",
+  "White gills, a ring, and a cup-like sac at the base",
+  "Starts as an egg-like button",
+]
+
+[[species]]
+id = "common-earthball"
+name = "Common earthball"
+scientific = "Scleroderma citrinum"
+rank = "species"
+kind = "mushroom"
+role = "lookalike"
+danger = "toxic"
+harm = "Causes stomach upset, sometimes severe."
+habitat = "On the ground in woods and lawns, often near trees"
+features = [
+  "Thick, tough, warty yellow-brown skin",
+  "Firm insides that turn purple-black early",
+  "No stem, just a root-like base",
+]
+
+[[species]]
+id = "false-morel"
+name = "False morel"
+scientific = "Gyromitra esculenta"
+rank = "species"
+kind = "mushroom"
+role = "lookalike"
+danger = "deadly"
+harm = "Contains gyromitrin, which breaks down into a rocket-fuel compound: vomiting, seizures and liver damage; it can be fatal."
+habitat = "Under conifers and in mixed woods in spring"
+features = [
+  "A brain-like, wrinkled, reddish-brown cap of lobes, not pits",
+  "Inside: cottony fibers or several chambers, not one hollow",
+  "The cap's lobes bulge irregularly over the stem",
+]
+
+[[species]]
+id = "early-false-morel"
+name = "Early false morel"
+scientific = "Verpa bohemica"
+rank = "species"
+kind = "mushroom"
+role = "lookalike"
+danger = "toxic"
+harm = "Causes stomach upset and loss of coordination in some people."
+habitat = "Moist woods and stream banks in early spring, often before true morels"
+features = [
+  "A thimble-like wrinkled cap attached only at the very top",
+  "A stem stuffed with cottony fibers",
+  "Appears early in spring",
+]
+
+[[species]]
+id = "false-chanterelle"
+name = "False chanterelle"
+scientific = "Hygrophoropsis aurantiaca"
+rank = "species"
+kind = "mushroom"
+role = "lookalike"
+danger = "toxic"
+harm = "Can cause stomach upset."
+habitat = "Near conifers and on rotting wood"
+features = [
+  "A deep orange cap, often soft and felty",
+  "Thin, crowded, true gills that fork evenly",
+  "Often on woody debris",
+]
