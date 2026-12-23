@@ -78,6 +78,8 @@ st.markdown(
   the states and provinces where it's recorded, and notes USDA's name when it differs. Citation:
   {usda()["citation"] or "USDA PLANTS (not matched yet)"}
 - **Map tiles:** © OpenStreetMap contributors, © CARTO.
+- **Fonts:** Rubik and Londrina Solid (SIL Open Font License), which your browser loads from
+  Google Fonts.
 - **Hosting:** the online version runs on Streamlit Community Cloud, which keeps its own usage
   statistics.
 - **References on cards:** iNaturalist, USDA PLANTS, Go Botany (Native Plant Trust) and

@@ -4,7 +4,7 @@ import random
 
 import streamlit as st
 
-from forage import quiz_ui, ui
+from forage import quiz_ui, style, ui
 from forage.species import RISKS, catalog
 
 KEY = "quiz_practice"
@@ -21,10 +21,10 @@ st.markdown(
     "Quiz yourself on any species: photos, dangerous lookalikes, warning signs and seasons. "
     "Practice doesn't save anything, so it never changes your daily review schedule."
 )
-with st.container(border=True):
-    left, right = st.columns(2)
-    kind = left.segmented_control("Kind", ["All", "Plants", "Mushrooms"], default="All")
-    count = right.segmented_control("Questions", [5, 10, 20], default=10)
+with style.card("practice"):
+    # One choice per row, so they fit at every text size
+    kind = st.segmented_control("Kind", ["All", "Plants", "Mushrooms"], default="All")
+    count = st.segmented_control("Questions", [5, 10, 20], default=10)
     risks = st.pills("Risk", list(RISKS), format_func=lambda r: RISKS[r][0], selection_mode="multi")
     pool = [
         s

@@ -7,7 +7,7 @@ import pydeck as pdk
 import requests
 import streamlit as st
 
-from forage import fallingfruit, geocode, inat, ui
+from forage import fallingfruit, geocode, inat, style, ui
 from forage.mode import is_online
 from forage.species import DANGERS, DANGEROUS, MONTH_NAMES, catalog, taxa
 
@@ -37,7 +37,7 @@ if not records:
     st.error("Run `uv run python scripts/verify_species.py` first, so the app knows the iNaturalist IDs.")
     st.stop()
 
-with st.form("place-search"):
+with style.card("search"), st.form("place-search", border=False):
     text = st.text_input(
         "Town, park or trail, or coordinates",
         placeholder="e.g. a town or state park, or 42.65, -73.75",
@@ -181,7 +181,7 @@ st.pydeck_chart(
         # Scrolling the page shouldn't zoom the map; use the + and - buttons or drag instead.
         views=[pdk.View(type="MapView", controller={"scrollZoom": False, "dragPan": True})],
         tooltip={"text": "{label}\n{access}"} if spots else None,
-        map_style=None,
+        map_style="dark" if style.is_dark() else "light",
     ),
     height=380,
 )
@@ -195,8 +195,8 @@ if not found:
     st.info("None of the species on your list have research-grade sightings here yet. "
             "Try a bigger radius.")
 for s in found:
-    with st.container(border=True):
-        left, right = st.columns([5, 2])
+    with style.card(f"found_{s.id}"):
+        left, right = st.columns([2, 1])
         with left:
             st.markdown(f"**{s.name}** *({s.scientific})*  \n{ui.badges(s, s.id in learned)}")
             n_all, n_month = count(s.id, all_time), count(s.id, this_month)
@@ -216,7 +216,7 @@ for s in found:
             st.link_button("Sightings map", inat.explore_url(id_by_species[s.id], lat, lng, radius),
                            icon=":material/open_in_new:", width="stretch")
             st.page_link("views/library.py", label="Study card", icon=":material/menu_book:",
-                         query_params={"species": s.id})
+                         query_params={"species": s.id}, width="stretch")
 
 # --- dangerous lookalikes ---------------------------------------------------------------------
 st.markdown(f"### Dangerous lookalikes recorded within {radius} km")

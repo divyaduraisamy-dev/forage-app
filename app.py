@@ -6,10 +6,13 @@ Online (Streamlit Community Cloud) the same code runs without saved progress; se
 
 import streamlit as st
 
+from forage import style
 from forage.mode import is_online
 from forage.species import catalog, taxa
 
 st.set_page_config(page_title="Forage · learn wild foods safely", page_icon=":material/eco:", layout="wide")
+# The Recipe Finder's look, with its Text size switch and light / dark button on every page.
+style.settings_bar()
 
 online = is_online()
 library = st.Page("views/library.py", title="Library", icon=":material/menu_book:", default=online)

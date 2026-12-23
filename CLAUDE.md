@@ -38,3 +38,12 @@ forage/mode.py. Read README.md first.
 
 ## Style
 - Plain language, no emojis anywhere (UI, docs, captions).
+- The look matches the MACSC Recipe Finder (`~/Downloads/macsc-recipe-finder`): light colours
+  and fonts in `.streamlit/config.toml`, everything else (dark mode, text sizes, buttons, cards,
+  alerts) in `forage/style.py`. The tests check the two stay in sync.
+- Keep the existing side menu, and don't add other side panels (the user's choice).
+- Bordered boxes use `style.card(name)` (or `danger=True` for a red outline) so they get the
+  outline. Safety colours stay: red, amber and green outlines on alerts, coloured badges.
+- Dark mode is painted over Streamlit's light theme with CSS, so check any new kind of widget in
+  both colour modes and at all three text sizes. `:red[...]` is the only coloured text; in dark
+  mode coloured text shows in the danger colour.

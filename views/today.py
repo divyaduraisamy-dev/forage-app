@@ -5,7 +5,7 @@ import random
 
 import streamlit as st
 
-from forage import quiz_ui, ui
+from forage import quiz_ui, style, ui
 from forage.progress import Progress
 from forage.species import catalog
 
@@ -33,6 +33,17 @@ def start_quiz(mode: str, ids: list[str]) -> None:
     quiz_ui.start(QUIZ, mode, ids)
 
 
+# The steps left today, numbered "Step 1 of 3" as in the Recipe Finder when there's more than one.
+steps = (["review"] if reviews_due else []) + (["learn"] if to_learn else []) + (
+    ["quiz"] if to_learn or new_due else []
+)
+
+
+def step(name: str) -> None:
+    if len(steps) > 1:
+        ui.step_label(steps.index(name) + 1, len(steps))
+
+
 # --- page ---------------------------------------------------------------------------
 st.title("Today")
 ui.safety_banner()
@@ -49,8 +60,9 @@ c3.metric("New today", f"{len(learned_today)} of {goal + extra}")
 c4.metric("Learned so far", f"{len(learned)} of {len(cat.edibles)}")
 
 if reviews_due:
-    with st.container(border=True):
-        st.markdown("### Step 1 · Review")
+    with style.card("review"):
+        step("review")
+        st.markdown("### Review")
         st.markdown(
             f"{len(reviews_due)} species {'is' if len(reviews_due) == 1 else 'are'} due for review: "
             + ", ".join(cat.get(sid).name for sid in reviews_due[:8])
@@ -61,14 +73,16 @@ if reviews_due:
 
 if to_learn:
     s = to_learn[0]
-    st.markdown(f"### {'Step 2 · ' if reviews_due else ''}Learn: new species {len(learned_today) + 1} of {goal + extra}")
-    with st.container(border=True):
+    step("learn")
+    st.markdown(f"### Learn: new species {len(learned_today) + 1} of {goal + extra}")
+    with style.card("learn"):
         ui.species_card(s)
     if st.button(f"I've studied {s.name}. Next →", type="primary"):
         prog.learn(s.id, today)
         st.rerun()
 elif new_due:
-    with st.container(border=True):
+    with style.card("quiz"):
+        step("quiz")
         st.markdown("### Quiz on today's new species")
         st.markdown(", ".join(cat.get(sid).name for sid in new_due))
         if st.button(f"Start the quiz ({len(new_due)})", type="primary"):

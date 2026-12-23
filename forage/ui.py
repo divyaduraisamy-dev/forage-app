@@ -8,7 +8,7 @@ import sys
 
 import streamlit as st
 
-from forage import inat
+from forage import inat, style
 from forage.species import DANGERS, DANGEROUS, RISKS, Species, catalog, months_label, taxa, usda
 
 POISON_HELP = "1-800-222-1222"
@@ -44,6 +44,11 @@ def safety_banner() -> None:
         "trouble breathing, has a seizure or collapses.",
         icon=":material/health_and_safety:",
     )
+
+
+def step_label(n: int, total: int) -> None:
+    """'STEP 1 OF 3' above a step's heading, as in the Recipe Finder."""
+    st.markdown(f"<p class='step-label'>Step {n} of {total}</p>", unsafe_allow_html=True)
 
 
 def risk_badge(risk: str) -> str:
@@ -171,7 +176,7 @@ def lookalike_panel(s: Species) -> None:
         if dangerous
         else "Lookalikes (none dangerous)"
     )
-    with st.container(border=True):
+    with style.card(f"lookalikes_{s.id}", danger=bool(dangerous)):
         st.markdown(f"#### {title}")
         if not pairs:
             st.info(

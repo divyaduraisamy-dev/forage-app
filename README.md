@@ -43,6 +43,17 @@ uv installs Python and everything the app needs the first time you run it.
 - **Safety & sources:** the safety rules, mushroom rules, and where every piece of data comes
   from.
 
+## How it looks
+
+The app uses the MACSC Recipe Finder's look: black text on cream, Rubik for text and Londrina
+Solid for headings, rounded buttons, and outlined cards. At the top of every page there's a
+**Text size** switch (A, A+, A++) and a half-circle button that switches between light and dark.
+Like the Recipe Finder, the choice lasts while the browser tab is open. Warnings keep their
+meaning in both modes: red outlines for danger, amber for caution, green for right answers.
+
+The colours and fonts are in `.streamlit/config.toml`; the dark colours and the rest of the
+styling are in `forage/style.py`.
+
 ## How spaced review works
 
 Each species you learn sits in a box. A right answer on a review day moves it up a box, so the
@@ -106,6 +117,8 @@ uv run python -I scripts/import_fallingfruit.py data/fallingfruit/raw data/taxa.
   the app's Safety & sources page). To refresh it with a newer checklist:
   `uv run python -I scripts/add_usda_plants.py ~/Downloads/plantlst.txt`
 - **Go Botany** (Native Plant Trust) and **Wikipedia**: reference links on the cards.
+- **Fonts:** Rubik and Londrina Solid (SIL Open Font License), which your browser loads from
+  Google Fonts.
 - **Not used:** ForageMap (no terms of use, license, API or download, so no permission to reuse
   its spots) and GBIF (not needed while iNaturalist covers sightings).
 

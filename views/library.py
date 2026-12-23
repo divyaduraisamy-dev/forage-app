@@ -5,9 +5,9 @@ import datetime as dt
 import pandas as pd
 import streamlit as st
 
-from forage import srs, ui
+from forage import srs, style, ui
 from forage.mode import is_online
-from forage.species import DANGERS, RISKS, catalog, months_label
+from forage.species import DANGEROUS, DANGERS, RISKS, catalog, months_label
 
 today = dt.date.today()
 cat = catalog()
@@ -29,10 +29,10 @@ edibles_tab, lookalikes_tab = st.tabs(
 )
 
 with edibles_tab:
-    f1, f2, f3 = st.columns([3, 2, 3])
-    search = f1.text_input("Search", placeholder="Name or scientific name")
-    kind = f2.segmented_control("Kind", ["All", "Plants", "Mushrooms"], default="All")
-    risks = f3.pills("Risk", list(RISKS), format_func=lambda r: RISKS[r][0], selection_mode="multi")
+    # One filter per row, so they fit at every text size
+    search = st.text_input("Search", placeholder="Name or scientific name")
+    kind = st.segmented_control("Kind", ["All", "Plants", "Mushrooms"], default="All")
+    risks = st.pills("Risk", list(RISKS), format_func=lambda r: RISKS[r][0], selection_mode="multi")
     t1, t2 = st.columns(2)
     season_only = t1.toggle("In season now")
     learned_only = t2.toggle("Only ones I've learned", disabled=not cards and is_online(),
@@ -65,7 +65,7 @@ with edibles_tab:
             format_func=lambda sid: f"{cat.get(sid).name} · {RISKS[cat.get(sid).risk][0]}"
             + (" · learned" if sid in cards else ""),
         )
-        with st.container(border=True):
+        with style.card("species"):
             ui.species_card(cat.get(chosen), learned=chosen in cards)
 
         st.markdown("#### All edible species")
@@ -113,7 +113,7 @@ with lookalikes_tab:
             index=start,
             format_func=lambda sid: f"{cat.get(sid).name} · {DANGERS[cat.get(sid).danger]}",
         )
-        with st.container(border=True):
+        with style.card("lookalike", danger=cat.get(chosen).danger in DANGEROUS):
             ui.lookalike_card(cat.get(chosen))
         st.markdown("#### All lookalikes")
         st.dataframe(
